@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "account": "FairUse_Szn",
+  "sites": [
+    {
+      "key": "247wolverine",
+      "name": "247Wolverine",
+      "handle": "247Wolverine",
+      "people": [
+        {
+          "key": "247wolverine:samwebb77",
+          "name": "Sam Webb",
+          "handle": "SamWebb77"
+        }
+      ]
+    },
+    {
+      "key": "on3",
+      "name": "On3",
+      "handle": "On3",
+      "people": [
+        {
+          "key": "on3:balas_wolverine",
+          "name": "Chris Balas",
+          "handle": "Balas_Wolverine"
+        },
+        {
+          "key": "on3:petenakos",
+          "name": "Pete Nakos",
+          "handle": "PeteNakos"
+        },
+        {
+          "key": "on3:anthonytbroome",
+          "name": "Anthony Broome",
+          "handle": "anthonytbroome"
+        }
+      ]
+    },
+    {
+      "key": "bluebyninety",
+      "name": "Blue By 90",
+      "handle": "bluebyninety",
+      "people": [
+        {
+          "key": "bluebyninety:trevormccue",
+          "name": "Trevor McCue",
+          "handle": "trevormccue"
+        }
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "id": "2129379205682954353",
+      "url": "https://x.com/Metaleka_/status/2129379205682954353",
+      "handle": "Metaleka_",
+      "name": "Michigan Metal 〽️",
+      "created": "2026-12-06T00:55:39.000Z",
+      "text": "🚨 MICHIGAN RUMOR UPDATE 🚨\n\nA message board user claiming to have an Alabama source says a verbal agreement has been reached, with an announcement expected Tuesday.\n\nThe implication is that Michigan is pursuing Kalen DeBoer, while Nick Saban would spearhead Alabama’s coaching se",
+      "image": "https://pbs.twimg.com/media/HY0TGiaW0AAQJ5z.jpg",
+      "sites": [
+        "on3"
+      ],
+      "people": [
+        "on3:balas_wolverine"
+      ]
+    },
+    {
+      "id": "2129365142282580308",
+      "url": "https://x.com/Underwood_SZN/status/2129365142282580308",
+      "handle": "Underwood_SZN",
+      "name": "Underwood Unleashed",
+      "created": "2026-12-05T23:59:46.000Z",
+      "text": "🚨🚨🚨 Michigan Football Rumor Update🚨🚨🚨\n\nPer Chris Balas. He is expecting Michigan to fire Kyle Whittingham Sunday or Monday. \n\nHe also says there is one coach that makes the most sense. \n\nWith all the recent smoke and speculation, is Kalen DeBoer heading to Ann Arbor?",
+      "image": "https://pbs.twimg.com/media/HY0GT5OWgAAmuDk.jpg",
+      "sites": [
+        "on3"
+      ],
+      "people": [
+        "on3:balas_wolverine"
+      ]
+    },
+    {
+      "id": "2128636738239160815",
+      "url": "https://x.com/Underwood_SZN/status/2128636738239160815",
+      "handle": "Underwood_SZN",
+      "name": "Underwood Unleashed",
+      "created": "2026-12-03T23:45:21.000Z",
+      "text": "🚨🚨🚨 Michigan Football Rumor Update 🚨🚨🚨\n\nChris Balas says former Michigan catcher Derek Kerr is a name to know for the potential interim AD tomorrow.",
+      "image": "https://pbs.twimg.com/media/HYpvzY3XEAA0xSc.jpg",
+      "sites": [
+        "on3"
+      ],
+      "people": [
+        "on3:balas_wolverine"
+      ]
+    },
+    {
+      "id": "2128569997861835043",
+      "url": "https://x.com/intrinsicvalyou/status/2128569997861835043",
+      "handle": "intrinsicvalyou",
+      "name": "Intrinsic",
+      "created": "2026-12-03T19:20:09.000Z",
+      "text": "Strange: This was all for Jay Hill to say goodbye.\n Kyle Whittingham somehow still surviving the narrative. 😬⏰",
+      "image": "https://pbs.twimg.com/media/HYozIZqW8AADELZ.jpg",
+      "sites": [
+        "on3"
+      ],
+      "people": [
+        "on3:balas_wolverine"
+      ]
+    },
+    {
+      "id": "2128559979946799396",
+      "url": "https://x.com/Metaleka_/status/2128559979946799396",
+      "handle": "Metaleka_",
+      "name": "Michigan Metal 〽️",
+      "created": "2026-12-03T18:40:20.000Z",
+      "text": "🚨 MICHIGAN RUMOR UPDATE 🚨\n\nWe now have even more conflicting information coming out of Ann Arbor.\n\nPete Nakos and Chris Balas are reporting that meetings are scheduled for 2 PM.\n\nMichigan associate AD Dave Ablauf is denying that practice has been canceled.\n\nRoss Dellenger repor",
+      "image": "https://pbs.twimg.com/media/HYoqBKAW8AAa15p.jpg",
+      "sites": [
+        "on3"
+      ],
+      "people": [
+        "on3:balas_wolverine"
+      ]
+    },
+    {
+      "id": "2128537666429874644",
+      "url": "https://x.com/Metaleka_/status/2128537666429874644",
+      "handle": "Metaleka_",
+      "name": "Michigan Metal 〽️",
+      "created": "2026-12-03T17:11:40.000Z",
+      "text": "🚨 MICHIGAN RUMOR UPDATE 🚨\n\nWe currently have conflicting information coming from two Michigan message boards regarding Kyle Whittingham’s future.\n\nBlue by Ninety is reporting that staff members have already been notified.\n\nThe Michigan Insider’s Sam Webb is reporting that his s",
+      "image": "https://pbs.twimg.com/media/HYoVuccXoAAyuPO.jpg",
+      "sites": [
+        "247wolverine",
+        "bluebyninety"
+      ],
+      "people": [
+        "247wolverine:samwebb77"
+      ]
+    },
+    {
+      "id": "2128528268160807084",
+      "url": "https://x.com/intrinsicvalyou/status/2128528268160807084",
+      "handle": "intrinsicvalyou",
+      "name": "Intrinsic",
+      "created": "2026-12-03T16:34:19.000Z",
+      "text": "He might get fired today 😭 He might get fired tomorrow 😱 He might get fired after that 😳\n I’m serious. Balas actually said this.\n💀 😭 💔",
+      "image": "https://pbs.twimg.com/media/HYoNLQ_WoAAcWL1.jpg",
+      "sites": [
+        "on3"
+      ],
+      "people": [
+        "on3:balas_wolverine"
+      ]
+    }
+  ],
+  "updated": "2026-12-06T14:41:41.279Z"
+}
