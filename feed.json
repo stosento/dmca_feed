@@ -54,6 +54,21 @@
   ],
   "posts": [
     {
+      "id": "2129656053256134835",
+      "url": "https://x.com/VictorsDucky/status/2129656053256134835",
+      "handle": "VictorsDucky",
+      "name": "VictorsDucky",
+      "created": "2026-12-06T19:15:44.000Z",
+      "text": "On Dickert",
+      "image": "https://pbs.twimg.com/media/HY4O5O5WcAAvAfE.jpg",
+      "sites": [
+        "on3"
+      ],
+      "people": [
+        "on3:balas_wolverine"
+      ]
+    },
+    {
       "id": "2129379205682954353",
       "url": "https://x.com/Metaleka_/status/2129379205682954353",
       "handle": "Metaleka_",
@@ -160,5 +175,5 @@
       ]
     }
   ],
-  "updated": "2026-12-06T15:24:06.946Z"
+  "updated": "2026-12-07T03:10:28.811Z"
 }
