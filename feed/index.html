@@ -3,21 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Post feed · DMCA Takedown Watch</title>
-<meta name="description" content="Posts @FairUse_Szn has flagged as possible copies of paywalled sports reporting, with the sites and writers each one tagged.">
+<title>Am I affected? · DMCA Takedown Watch</title>
+<meta name="description" content="Check whether @FairUse_Szn has flagged posts that may copy your work.">
 <meta name="theme-color" content="#0e1012">
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DMCA Takedown Watch">
-<meta property="og:title" content="Post feed · DMCA Takedown Watch">
-<meta property="og:description" content="Posts @FairUse_Szn has flagged as possible copies, with the sites and writers each one tagged.">
+<meta property="og:title" content="Am I affected? · DMCA Takedown Watch">
+<meta property="og:description" content="Check whether @FairUse_Szn has flagged posts that may copy your work.">
 <meta property="og:image" content="https://stosento.github.io/dmca_feed/logo-512.png">
 <meta property="og:url" content="https://stosento.github.io/dmca_feed/feed/">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:site" content="@FairUse_Szn">
 <meta name="twitter:image" content="https://stosento.github.io/dmca_feed/logo-512.png">
-<link rel="stylesheet" href="../style.css?v=9">
+<link rel="stylesheet" href="../style.css?v=10">
 </head>
 <body>
 <header class="brand">
@@ -31,22 +31,20 @@
 <nav class="tabs" aria-label="Pages">
   <a href="../">Overview</a>
   <a href="../tutorials/">Step-by-step tutorials</a>
-  <a href="./" aria-current="page">Post feed</a>
+  <a href="./" aria-current="page">Am I affected?</a>
 </nav>
 
-<h1>Post feed</h1>
-<p class="lead">Posts @FairUse_Szn has flagged as possible copies, newest first, with the sites and writers each one tagged.
-If one copies your work, the <a href="../tutorials/#report">tutorials</a> show how to report it.</p>
-<p class="muted">Screenshots and post text are blurred so this page doesn't repeat the copied content. Use "View post on X" to see the original.
-"Possible" because only the copyright owner can say whether a post was licensed or fair use. Only report work you own.</p>
+<h1>Am I affected?</h1>
+<p class="lead">Enter your X handle, or your site's X handle or website, to see whether @FairUse_Szn has flagged posts that may copy your work.</p>
 
-<div class="feedbar">
-  <label>Site <select id="site"><option value="">All sites</option></select></label>
-  <label>Search <input id="q" type="search" placeholder="Writer, site or poster"></label>
-  <span id="count" class="muted"></span>
-</div>
+<form id="lookup" class="lookup" autocomplete="off">
+  <label for="q" class="sr">X handle or website</label>
+  <input id="q" type="search" placeholder="@yourhandle or yoursite.com" spellcheck="false" required>
+  <button class="btn" type="submit">Check</button>
+</form>
+<p class="muted">Only exact matches are shown, so you need to know the handle or website. Nothing you type leaves your browser.</p>
 
-<div id="posts" class="feedgrid" aria-live="polite"><p class="muted">Loading the feed…</p></div>
+<div id="result" aria-live="polite"></div>
 <p id="updated" class="muted"></p>
 
 <footer class="muted">
@@ -61,71 +59,75 @@ If one copies your work, the <a href="../tutorials/#report">tutorials</a> show h
 (function () {
   const $ = id => document.getElementById(id);
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
-  const when = iso => { const d = new Date(iso); return isNaN(d) ? '' : d.toLocaleDateString([], { month: 'short', day: 'numeric', year: 'numeric' }); };
-  const safeUrl = (u, re) => (typeof u === 'string' && re.test(u) ? u : '');
-  // X sends post text with &amp; &lt; &gt; escaped; shown as plain text, so turn them back.
-  const unescapeX = t => t.replace(/&(amp|lt|gt|quot|#39);/g, (m, e) => ({ amp: '&', lt: '<', gt: '>', quot: '"', '#39': "'" })[e]);
+  const day = iso => { const d = new Date(iso); return isNaN(d) ? '' : d.toLocaleDateString([], { month: 'short', day: 'numeric', year: 'numeric' }); };
+  const domain = u => String(u || '').toLowerCase().replace(/^https?:\/\//, '').replace(/^www\./, '').replace(/[/?#].*$/, '');
   let feed = null;
 
-  function render() {
-    const site = $('site').value;
-    const q = $('q').value.trim().toLowerCase().replace(/^@/, '');
-    const sites = new Map(feed.sites.map(s => [s.key, s]));
-    const people = new Map(feed.sites.flatMap(s => s.people.map(u => [u.key, u])));
-    const shown = feed.posts.filter(p => {
-      if (site && !p.sites.includes(site)) return false;
-      if (!q) return true;
-      const hay = [p.handle, p.name, ...p.sites.map(k => { const s = sites.get(k); return s ? s.name + ' ' + s.handle : k; }),
-        ...p.people.map(k => { const u = people.get(k); return u ? u.name + ' ' + u.handle : k; })].join(' ').toLowerCase();
-      return hay.includes(q);
-    });
-    $('count').textContent = `${shown.length} post${shown.length === 1 ? '' : 's'}`;
-    const box = $('posts');
-    box.replaceChildren();
-    if (!shown.length) { box.appendChild(el('p', 'muted', 'No posts match.')); return; }
-    for (const p of shown) {
-      const url = safeUrl(p.url, /^https:\/\/(x|twitter)\.com\/\w+\/status\/\d+$/);
-      const img = safeUrl(p.image, /^https:\/\/pbs\.twimg\.com\//);
-      const card = el('article', 'fcard');
-      if (img) {
-        const a = el('a', 'fimg'); a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer';
-        const i = el('img'); i.src = img + (img.includes('?') ? '&' : '?') + 'name=thumb'; i.alt = 'Blurred screenshot from the post'; i.loading = 'lazy'; i.referrerPolicy = 'no-referrer';
-        i.addEventListener('error', () => a.remove(), { once: true });
-        a.appendChild(i); card.appendChild(a);
-      }
-      const body = el('div', 'fbody');
-      const meta = el('div', 'fmeta');
-      meta.append(el('b', null, '@' + p.handle), el('span', 'muted', ' · ' + when(p.created)));
-      body.appendChild(meta);
-      if (p.text) { const tx = el('p', 'ftext', unescapeX(p.text)); tx.setAttribute('aria-hidden', 'true'); body.appendChild(tx); }
-      const tags = el('div', 'ftags');
-      for (const k of p.sites) {
-        const s = sites.get(k); if (!s) continue;
-        const writers = p.people.filter(pk => pk.split(':')[0] === k).map(pk => people.get(pk)).filter(Boolean).map(u => u.name);
-        tags.appendChild(el('span', 'pill', s.name + (writers.length ? ': ' + writers.join(', ') : '')));
-      }
-      body.appendChild(tags);
-      if (url) { const a = el('a', 'flink', 'View post on X'); a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer'; body.appendChild(a); }
-      card.appendChild(body);
-      $('posts').appendChild(card);
+  // Same matching as the extension: a writer's handle, or a site's handle, name or website. Exact only.
+  function lookup(raw) {
+    let t = raw.trim().toLowerCase().replace(/^https?:\/\/(www\.)?(x|twitter)\.com\//, '@');
+    const isHandle = t.startsWith('@') || !/\./.test(t);
+    const h = t.replace(/^@/, '').replace(/[/?#].*$/, '');
+    const d = domain(t);
+    const writers = [];
+    const sites = [];
+    for (const s of feed.sites) {
+      if ((isHandle && String(s.handle).toLowerCase() === h) || (!isHandle && s.url && domain(s.url) === d) || String(s.name).toLowerCase() === t) sites.push(s);
+      for (const u of s.people) if (isHandle && String(u.handle).toLowerCase() === h) writers.push(u);
     }
+    const wk = new Set(writers.map(u => u.key));
+    const sk = new Set(sites.map(s => s.key));
+    const posts = feed.posts.filter(p => p.people.some(k => wk.has(k) || sk.has(k.split(':')[0])) || p.sites.some(k => sk.has(k)));
+    return { writers, sites, posts };
+  }
+
+  function show(raw) {
+    const box = $('result');
+    box.replaceChildren();
+    if (!raw.trim()) return;
+    const { writers, sites, posts } = lookup(raw);
+    const card = el('div', 'box result');
+    if (!posts.length) {
+      card.appendChild(el('p', null, 'No flagged posts match "' + raw.trim() + '".'));
+      card.appendChild(el('p', 'muted', 'Check the spelling, or try your site\'s X handle or website. New callouts are added as they\'re posted.'));
+      box.appendChild(card); return;
+    }
+    const who = sites.length ? sites.map(s => s.name).join(', ') : writers.map(u => u.name).join(', ');
+    const n = posts.length;
+    const dates = posts.map(p => p.created).filter(Boolean).sort();
+    const head = el('p', 'rhead');
+    head.append(el('strong', null, n + ' flagged post' + (n === 1 ? '' : 's')), document.createTextNode(' may copy work from ' + who + '.'));
+    card.appendChild(head);
+    if (dates.length) card.appendChild(el('p', 'muted', n === 1 ? 'Posted ' + day(dates[0]) + '.' : 'Posted between ' + day(dates[0]) + ' and ' + day(dates[dates.length - 1]) + '.'));
+    if (sites.length) {
+      const named = new Map();
+      for (const s of sites) for (const u of s.people) { const c = posts.filter(p => p.people.includes(u.key)).length; if (c) named.set(u.name, c); }
+      if (named.size) card.appendChild(el('p', 'muted', 'Writers tagged: ' + [...named].map(([k, v]) => k + ' (' + v + ')').join(', ') + '.'));
+    }
+    const next = el('p');
+    next.append(document.createTextNode('If any of it is your work, the free Chrome extension lists these posts and fills in X\'s form for you. '));
+    const a1 = el('a', null, 'How to get it'); a1.href = '../#extension'; next.appendChild(a1);
+    next.appendChild(document.createTextNode(' · '));
+    const a2 = el('a', null, 'Step-by-step tutorials'); a2.href = '../tutorials/'; next.appendChild(a2);
+    card.appendChild(next);
+    box.appendChild(card);
   }
 
   fetch('../feed.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(f => {
     if (!f || !Array.isArray(f.posts) || !Array.isArray(f.sites)) throw new Error('bad feed');
     f.sites = f.sites.map(s => ({ ...s, people: Array.isArray(s.people) ? s.people : [] }));
-    f.posts = f.posts.map(p => ({ ...p, sites: Array.isArray(p.sites) ? p.sites : [], people: Array.isArray(p.people) ? p.people : [] }))
-      .sort((a, b) => String(b.created).localeCompare(String(a.created)));
+    f.posts = f.posts.map(p => ({ ...p, sites: Array.isArray(p.sites) ? p.sites : [], people: Array.isArray(p.people) ? p.people : [] }));
     feed = f;
-    for (const s of [...f.sites].sort((a, b) => a.name.localeCompare(b.name))) {
-      if (!f.posts.some(p => p.sites.includes(s.key))) continue;
-      const o = document.createElement('option'); o.value = s.key; o.textContent = s.name; $('site').appendChild(o);
-    }
-    if (f.updated) $('updated').textContent = 'Feed updated ' + new Date(f.updated).toLocaleString([], { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) + '.';
-    $('site').addEventListener('change', render);
-    $('q').addEventListener('input', render);
-    render();
-  }).catch(() => { $('posts').replaceChildren(el('p', 'muted', "Couldn't load the feed. Try reloading the page.")); });
+    if (f.updated) $('updated').textContent = 'List updated ' + new Date(f.updated).toLocaleString([], { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) + '.';
+    const q = new URLSearchParams(location.search).get('q');
+    if (q) { $('q').value = q; show(q); }
+  }).catch(() => { $('result').replaceChildren(el('p', 'muted', "Couldn't load the list. Try reloading the page.")); });
+
+  $('lookup').addEventListener('submit', e => {
+    e.preventDefault();
+    if (!feed) return;
+    show($('q').value);
+  });
 })();
 </script>
 </body>
