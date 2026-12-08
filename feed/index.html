@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:site" content="@FairUse_Szn">
 <meta name="twitter:image" content="https://stosento.github.io/dmca_feed/logo-512.png">
-<link rel="stylesheet" href="../style.css?v=7">
+<link rel="stylesheet" href="../style.css?v=8">
 </head>
 <body>
 <header class="brand">
@@ -62,6 +62,8 @@ If one copies your work, the <a href="../tutorials/#report">tutorials</a> show h
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
   const when = iso => { const d = new Date(iso); return isNaN(d) ? '' : d.toLocaleDateString([], { month: 'short', day: 'numeric', year: 'numeric' }); };
   const safeUrl = (u, re) => (typeof u === 'string' && re.test(u) ? u : '');
+  // X sends post text with &amp; &lt; &gt; escaped; shown as plain text, so turn them back.
+  const unescapeX = t => t.replace(/&(amp|lt|gt|quot|#39);/g, (m, e) => ({ amp: '&', lt: '<', gt: '>', quot: '"', '#39': "'" })[e]);
   let feed = null;
 
   function render() {
@@ -94,7 +96,7 @@ If one copies your work, the <a href="../tutorials/#report">tutorials</a> show h
       const meta = el('div', 'fmeta');
       meta.append(el('b', null, '@' + p.handle), el('span', 'muted', ' · ' + when(p.created)));
       body.appendChild(meta);
-      if (p.text) body.appendChild(el('p', 'ftext', p.text));
+      if (p.text) body.appendChild(el('p', 'ftext', unescapeX(p.text)));
       const tags = el('div', 'ftags');
       for (const k of p.sites) {
         const s = sites.get(k); if (!s) continue;
