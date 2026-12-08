@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Step-by-step tutorials · DMCA Takedown Watch">
 <meta name="twitter:description" content="Guides for installing DMCA Form Helper, reporting posts, filing for your organization, and filing by hand.">
 <meta name="twitter:image" content="https://stosento.github.io/dmca_feed/logo-512.png">
-<link rel="stylesheet" href="../style.css?v=3">
+<link rel="stylesheet" href="../style.css?v=4">
 </head>
 <body>
 <header class="brand">
@@ -37,6 +37,7 @@
 
 <h1>Step-by-step tutorials</h1>
 <p class="lead">Pick the guide you need. Only report work you own or are authorized to act for.</p>
+<p class="tutctl"><button type="button" id="openAll">Expand all</button> <button type="button" id="closeAll">Collapse all</button></p>
 <ol class="toc">
   <li><a href="#install">Install the extension</a></li>
   <li><a href="#setup">Save your details</a></li>
@@ -47,8 +48,8 @@
   <li><a href="#trouble">If something doesn't work</a></li>
 </ol>
 
-<section class="tut" id="install">
-  <h2>1. Install the extension</h2>
+<details class="tut" id="install">
+  <summary><h2>1. Install the extension</h2></summary>
   <p class="muted">About 2 minutes. Desktop Chrome, Edge or Brave. Phones and tablets can't run extensions.</p>
   <ol>
     <li>Get the link: the extension is unlisted, so email <a href="mailto:fair-use-szn@proton.me?subject=DMCA%20Form%20Helper%20link">fair-use-szn@proton.me</a> or DM <a href="https://x.com/FairUse_Szn">@FairUse_Szn</a> and we'll send it.</li>
@@ -56,10 +57,10 @@
     <li>Click <b>Add to Chrome</b>, then <b>Add extension</b>. Chrome asks to let it read and change data on help.x.com and stosento.github.io: the first is where it fills the form, the second is where it downloads the list of flagged posts.</li>
     <li>Click the puzzle-piece icon at the top right of Chrome and click the pin next to <b>DMCA Form Helper</b>, so its icon stays in the toolbar.</li>
   </ol>
-</section>
+</details>
 
-<section class="tut" id="setup">
-  <h2>2. Save your details</h2>
+<details class="tut" id="setup">
+  <summary><h2>2. Save your details</h2></summary>
   <p class="muted">Once. They're saved only in your browser and never sent anywhere.</p>
   <ol>
     <li>Click the extension's icon.</li>
@@ -67,10 +68,10 @@
     <li>Fill in your details: the copyright owner's name (you, or your company), your name, company, job title, address, country and phone. Write the country as X lists it, for example <b>United States</b>. Leave anything you don't want filled blank.</li>
     <li>Click <b>Save</b>.</li>
   </ol>
-</section>
+</details>
 
-<section class="tut" id="report">
-  <h2>3. Report posts with the extension</h2>
+<details class="tut" id="report">
+  <summary><h2>3. Report posts with the extension</h2></summary>
   <ol>
     <li>Sign in to X in the same browser.</li>
     <li>Click the extension's icon and click <b>Open the DMCA form</b>. Or go to the <a href="https://help.x.com/en/forms/ipi/dmca/copyright-owner">copyright form</a> yourself.</li>
@@ -81,10 +82,10 @@
     <li>Read and tick the three statements, type your full name as the signature, and press <b>Submit</b>. The extension never does these for you.</li>
   </ol>
   <p>You can report several posts in one form. They count as one notice.</p>
-</section>
+</details>
 
-<section class="tut" id="organization">
-  <h2>4. File for your organization's writers</h2>
+<details class="tut" id="organization">
+  <summary><h2>4. File for your organization's writers</h2></summary>
   <p>For site admins, editors or legal staff reporting on behalf of their writers.</p>
   <ol>
     <li>Check you're authorized to act for the copyright owner (usually your employer).</li>
@@ -93,19 +94,19 @@
     <li>In your details, put the organization as the copyright owner and yourself as the person filing.</li>
     <li>On X's form, under "Please verify who is being affected by this", pick the authorized-representative option, then follow <a href="#report">tutorial 3</a>. Each post in the panel shows which writer it tagged, and the descriptions name the writers of the posts you add.</li>
   </ol>
-</section>
+</details>
 
-<section class="tut" id="after">
-  <h2>5. After you submit</h2>
+<details class="tut" id="after">
+  <summary><h2>5. After you submit</h2></summary>
   <ol>
     <li>Back in the panel, click <b>Mark as submitted</b>. Those posts are hidden from your list from then on, so you don't report them twice.</li>
     <li>Marked one by mistake? Click <b>Undo</b> right away, or <b>Show submitted posts</b> and then <b>Unmark</b>.</li>
     <li>X emails you about the report. If it removes the post, the person who posted it is told and can file a counter-notice.</li>
   </ol>
-</section>
+</details>
 
-<section class="tut" id="by-hand">
-  <h2>6. File by hand (no extension)</h2>
+<details class="tut" id="by-hand">
+  <summary><h2>6. File by hand (no extension)</h2></summary>
   <ol>
     <li>Sign in to X, then open the <a href="https://help.x.com/en/forms/ipi/dmca/copyright-owner">copyright report form</a>. If you're filing for your employer or a client, pick the authorized-representative option under "Please verify who is being affected by this".</li>
     <li>Fill in your name, address and contact details.</li>
@@ -116,17 +117,17 @@
     <li><b>Describe infringement:</b> for example "The post reproduces my copyrighted content as a screenshot without permission."</li>
     <li>Read and tick the three statements, type your full name as your signature, and submit.</li>
   </ol>
-</section>
+</details>
 
-<section class="tut" id="trouble">
-  <h2>7. If something doesn't work</h2>
+<details class="tut" id="trouble">
+  <summary><h2>7. If something doesn't work</h2></summary>
   <ul>
     <li><b>No posts in the panel:</b> check the handle in the popup is the one @FairUse_Szn tagged, then click <b>Refresh</b> in the panel. New callouts can take a few minutes to appear.</li>
     <li><b>A field wasn't filled:</b> the panel lists what it couldn't fill. Fill those yourself. For Country, make sure the saved text matches X's list exactly.</li>
     <li><b>Nothing happens on the form:</b> make sure you're signed in to X, then reload the page. Check the extension is switched on with <b>Fill the form automatically</b> in its popup.</li>
     <li><b>Still stuck:</b> email <a href="mailto:fair-use-szn@proton.me">fair-use-szn@proton.me</a>.</li>
   </ul>
-</section>
+</details>
 
 <footer class="muted">
   <img src="../logo.webp" alt="" width="40" height="40">
@@ -135,5 +136,17 @@
   <p>These guides aren't legal advice. This site and the extension are independent and aren't affiliated with, endorsed by, or sponsored by X Corp.</p>
   </div>
 </footer>
+<script>
+  // Opens the guide a link points to (from the list above or another page).
+  function openFromHash() {
+    const el = location.hash && document.getElementById(location.hash.slice(1));
+    if (el && el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView(); }
+  }
+  window.addEventListener('hashchange', openFromHash);
+  openFromHash();
+  const all = () => document.querySelectorAll('details.tut');
+  document.getElementById('openAll').onclick = () => all().forEach(d => { d.open = true; });
+  document.getElementById('closeAll').onclick = () => all().forEach(d => { d.open = false; });
+</script>
 </body>
 </html>
