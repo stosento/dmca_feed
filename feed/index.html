@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:site" content="@FairUse_Szn">
 <meta name="twitter:image" content="https://stosento.github.io/dmca_feed/logo-512.png">
-<link rel="stylesheet" href="../style.css?v=8">
+<link rel="stylesheet" href="../style.css?v=9">
 </head>
 <body>
 <header class="brand">
@@ -37,7 +37,8 @@
 <h1>Post feed</h1>
 <p class="lead">Posts @FairUse_Szn has flagged as possible copies, newest first, with the sites and writers each one tagged.
 If one copies your work, the <a href="../tutorials/#report">tutorials</a> show how to report it.</p>
-<p class="muted">"Possible" because only the copyright owner can say whether a post was licensed or fair use. Only report work you own.</p>
+<p class="muted">Screenshots and post text are blurred so this page doesn't repeat the copied content. Use "View post on X" to see the original.
+"Possible" because only the copyright owner can say whether a post was licensed or fair use. Only report work you own.</p>
 
 <div class="feedbar">
   <label>Site <select id="site"><option value="">All sites</option></select></label>
@@ -88,7 +89,7 @@ If one copies your work, the <a href="../tutorials/#report">tutorials</a> show h
       const card = el('article', 'fcard');
       if (img) {
         const a = el('a', 'fimg'); a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer';
-        const i = el('img'); i.src = img + (img.includes('?') ? '&' : '?') + 'name=small'; i.alt = 'Screenshot in the post'; i.loading = 'lazy'; i.referrerPolicy = 'no-referrer';
+        const i = el('img'); i.src = img + (img.includes('?') ? '&' : '?') + 'name=thumb'; i.alt = 'Blurred screenshot from the post'; i.loading = 'lazy'; i.referrerPolicy = 'no-referrer';
         i.addEventListener('error', () => a.remove(), { once: true });
         a.appendChild(i); card.appendChild(a);
       }
@@ -96,7 +97,7 @@ If one copies your work, the <a href="../tutorials/#report">tutorials</a> show h
       const meta = el('div', 'fmeta');
       meta.append(el('b', null, '@' + p.handle), el('span', 'muted', ' · ' + when(p.created)));
       body.appendChild(meta);
-      if (p.text) body.appendChild(el('p', 'ftext', unescapeX(p.text)));
+      if (p.text) { const tx = el('p', 'ftext', unescapeX(p.text)); tx.setAttribute('aria-hidden', 'true'); body.appendChild(tx); }
       const tags = el('div', 'ftags');
       for (const k of p.sites) {
         const s = sites.get(k); if (!s) continue;
