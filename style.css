@@ -28,8 +28,19 @@ code{font-size:14px;background:var(--surface);border:1px solid var(--line);paddi
 .btn{display:inline-block;padding:10px 20px;border-radius:999px;background:var(--gold);color:#111;text-decoration:none;font-weight:800}
 .btn:hover{background:#f4c062;color:#111}
 .toc{columns:2;padding-left:20px}.toc li{break-inside:avoid}
-.tut{border-top:1px solid var(--line);margin-top:36px;padding-top:2px;scroll-margin-top:60px}
-.tut h2{margin-top:24px}
+.tut{border:1px solid var(--line);border-radius:12px;background:var(--surface);margin:12px 0;scroll-margin-top:60px}
+.tut summary{list-style:none;cursor:pointer;padding:14px 48px 14px 20px;position:relative}
+.tut summary::-webkit-details-marker{display:none}
+.tut summary h2{margin:0;padding:0;font-size:19px;display:inline}
+.tut summary h2::before{display:none}
+.tut summary::after{content:"";position:absolute;right:20px;top:50%;width:9px;height:9px;border-right:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:translateY(-70%) rotate(45deg);transition:transform .15s}
+.tut[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+.tut summary:hover h2{color:var(--gold)}
+.tut[open] summary{border-bottom:1px solid var(--line)}
+.tut > :not(summary){margin-left:20px;margin-right:20px}
+.tut > :last-child{margin-bottom:16px}
+.tutctl button{font:inherit;font-size:14px;font-weight:600;color:var(--gold);background:none;border:1px solid var(--line);border-radius:999px;padding:4px 14px;cursor:pointer}
+.tutctl button:hover{border-color:var(--gold)}
 .muted{color:var(--muted);font-size:14px}
 footer{margin-top:56px;border-top:1px solid var(--line);padding-top:18px;display:flex;gap:16px;align-items:flex-start}
 footer img{width:40px;height:40px;border-radius:50%;flex:none;opacity:.9}
