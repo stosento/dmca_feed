@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Step-by-step tutorials · DMCA Takedown Watch">
 <meta name="twitter:description" content="Guides for installing DMCA Form Helper, reporting posts, and filing for your organization.">
 <meta name="twitter:image" content="https://stosento.github.io/dmca_feed/logo-512.png">
-<link rel="stylesheet" href="../style.css?v=10">
+<link rel="stylesheet" href="../style.css?v=11">
 </head>
 <body>
 <header class="brand">
@@ -42,8 +42,7 @@
 <ol class="toc">
   <li><a href="#install">Install the extension</a></li>
   <li><a href="#setup">Save your details</a></li>
-  <li><a href="#report">Report posts with the extension</a></li>
-  <li><a href="#organization">File for your organization's writers</a></li>
+  <li><a href="#report">Report posts (for yourself or for someone else)</a></li>
   <li><a href="#after">After you submit</a></li>
   <li><a href="#trouble">If something doesn't work</a></li>
 </ol>
@@ -72,11 +71,30 @@
 
 <details class="tut" id="report">
   <summary><h2>3. Report posts with the extension</h2></summary>
-  <ol>
-    <li>Sign in to X in the same browser.</li>
-    <li>Click the extension's icon and click <b>Open the DMCA form</b>. Or go to the <a href="https://help.x.com/en/forms/ipi/dmca/copyright-owner">copyright form</a> yourself.</li>
+  <div class="cols">
+    <div class="col" id="yourself">
+      <h3>Submitting for myself</h3>
+      <p class="muted">You wrote it, or you own the site.</p>
+      <ol>
+        <li>In the extension's popup, type your X handle. Leave <b>I'm also filing for my organization's writers</b> unticked.</li>
+        <li>In your details, put yourself (or your company, if it owns the work) as the copyright owner.</li>
+        <li>Sign in to X, click the extension's icon and click <b>Open the DMCA form</b>. Keep "I am the copyright owner" selected at the top.</li>
+      </ol>
+    </div>
+    <div class="col" id="organization">
+      <h3>Submitting on behalf of someone else</h3>
+      <p class="muted">For example a site admin, editor or legal staff reporting for their writers. Make sure you're authorized to act for the copyright owner.</p>
+      <ol>
+        <li>In the popup, type your own handle, tick <b>I'm also filing for my organization's writers</b>, and enter the organization's X handle or website (<code>@yoursite</code> or <code>yoursite.com</code>).</li>
+        <li>In your details, put the organization (or the writer) as the copyright owner and yourself as the person filing.</li>
+        <li>Sign in to X, click the extension's icon and click <b>Open the DMCA form</b>. At the top, under "Please verify who is being affected by this", pick the authorized-representative option.</li>
+      </ol>
+    </div>
+  </div>
+  <h3>Then, either way</h3>
+  <ol start="4">
     <li>Wait a few seconds. Your details fill in and are outlined in orange. "Where is this infringement happening?" is set to X and "Type of copyrighted work" to Image/Photograph. A panel at the bottom right lists what was filled.</li>
-    <li>In the panel, under <b>Posts to report</b>, tick the posts that copied your work. Use <b>Open post</b> to check one first.</li>
+    <li>In the panel, under <b>Posts to report</b>, tick the posts that copied the work. Use <b>Open post</b> to check one first. When filing for an organization, each post shows which writer it tagged.</li>
     <li>Click <b>Add to the form</b>. Their links go into "URL(s) to the infringing material", and the three description boxes are written for you. To take a post back out, untick it.</li>
     <li>Read every field and fix anything that's wrong. The descriptions are a starting point: edit them freely.</li>
     <li>Read and tick the three statements, type your full name as the signature, and press <b>Submit</b>. The extension never does these for you.</li>
@@ -84,20 +102,8 @@
   <p>You can list several posts in one form and submit them together, instead of filling it out once for each.</p>
 </details>
 
-<details class="tut" id="organization">
-  <summary><h2>4. File for your organization's writers</h2></summary>
-  <p>For site admins, editors or legal staff reporting on behalf of their writers.</p>
-  <ol>
-    <li>Check you're authorized to act for the copyright owner (usually your employer).</li>
-    <li>In the extension's popup, type your own handle, then tick <b>I'm also filing for my organization's writers</b>.</li>
-    <li>Enter your organization's X handle or website, for example <code>@yoursite</code> or <code>yoursite.com</code>. The popup now counts posts that tagged the organization or any of its writers.</li>
-    <li>In your details, put the organization as the copyright owner and yourself as the person filing.</li>
-    <li>On X's form, under "Please verify who is being affected by this", pick the authorized-representative option, then follow <a href="#report">tutorial 3</a>. Each post in the panel shows which writer it tagged, and the descriptions name the writers of the posts you add.</li>
-  </ol>
-</details>
-
 <details class="tut" id="after">
-  <summary><h2>5. After you submit</h2></summary>
+  <summary><h2>4. After you submit</h2></summary>
   <ol>
     <li>Back in the panel, click <b>Mark as submitted</b>. Those posts are hidden from your list from then on, so you don't report them twice.</li>
     <li>Marked one by mistake? Click <b>Undo</b> right away, or <b>Show submitted posts</b> and then <b>Unmark</b>.</li>
@@ -107,7 +113,7 @@
 
 
 <details class="tut" id="trouble">
-  <summary><h2>6. If something doesn't work</h2></summary>
+  <summary><h2>5. If something doesn't work</h2></summary>
   <ul>
     <li><b>No posts in the panel:</b> check the handle in the popup is the one @FairUse_Szn tagged, then click <b>Refresh</b> in the panel. New callouts can take a few minutes to appear.</li>
     <li><b>A field wasn't filled:</b> the panel lists what it couldn't fill. Fill those yourself. For Country, make sure the saved text matches X's list exactly.</li>
@@ -127,7 +133,8 @@
   // Opens the guide a link points to (from the list above or another page).
   function openFromHash() {
     const el = location.hash && document.getElementById(location.hash.slice(1));
-    if (el && el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView(); }
+    const box = el && el.closest('details');
+    if (box) { box.open = true; el.scrollIntoView(); }
   }
   window.addEventListener('hashchange', openFromHash);
   openFromHash();
