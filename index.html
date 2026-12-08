@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reporting copied content on X</title>
+<meta name="description" content="How writers and sites tagged by @FairUse_Szn can file a copyright (DMCA) report with X, by hand or with a free Chrome extension.">
+<style>
+body{font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;max-width:680px;margin:40px auto;padding:0 20px;color:#0f1419}
+h1{font-size:30px;line-height:1.2;margin-bottom:8px}h2{font-size:21px;margin-top:36px}
+a{color:#1d4ed8}li{margin:6px 0}.lead{font-size:18px;color:#3b4753}
+.box{border:1px solid #cfd9de;border-radius:10px;padding:14px 18px;margin:18px 0}
+.warn{border-left:4px solid #f59e0b}
+.btn{display:inline-block;padding:9px 18px;border-radius:999px;background:#0f1419;color:#fff;text-decoration:none;font-weight:600}
+.muted{color:#536471;font-size:14px}footer{margin-top:48px;border-top:1px solid #cfd9de;padding-top:16px}
+@media (prefers-color-scheme:dark){body{background:#15202b;color:#e7e9ea}a{color:#6ea8fe}.lead{color:#b9c3cc}.box,footer{border-color:#38444d}.btn{background:#e7e9ea;color:#0f1419}.muted{color:#8b98a5}}
+</style>
+</head>
+<body>
+<h1>Reporting copied content on X</h1>
+<p class="lead">If @FairUse_Szn tagged you, someone posted a screenshot of content from your site or your writing. If it's your work and you didn't allow it, you can ask X to take it down with a copyright (DMCA) report.</p>
+
+<div class="box warn">
+  <b>Only report work you own</b> (or that you're authorized to act for, such as your employer's).
+  A DMCA notice is a legal statement you sign under penalty of perjury. Before filing, consider whether the post could be fair use,
+  for example short quotes with commentary. This page isn't legal advice.
+</div>
+
+<h2>The quick way: the free Chrome extension</h2>
+<p>DMCA Form Helper fills in X's form for you. Save your details once, type your X handle, and it lists the posts @FairUse_Szn has flagged that tagged you.
+Tick the ones to report and it adds their links and writes the descriptions. You check everything, sign, and press Submit yourself.</p>
+<p id="ext"><span class="muted">Coming soon: the extension is waiting for Chrome Web Store approval. Until then, use the steps below.</span></p>
+<p class="muted">Desktop Chrome, Edge or Brave only. Your details stay in your browser. <a href="privacy/">Privacy policy</a>.</p>
+
+<h2>By hand</h2>
+<ol>
+  <li>Sign in to X, then open the <a href="https://help.x.com/en/forms/ipi/dmca/copyright-owner">copyright report form</a>.
+    If you're filing for your employer or a client, pick the authorized-representative option under "Please verify who is being affected by this" at the top.</li>
+  <li>Fill in your name, address and contact details.</li>
+  <li>For <b>Where is this infringement happening?</b> choose <b>X</b>. For <b>Type of copyrighted work</b> choose <b>Image/Photograph</b> (the posts are screenshots).</li>
+  <li><b>Description of the original work:</b> say what was copied, for example "Article by [your name], published by [your site]".</li>
+  <li><b>Link(s) to the original work:</b> the article's address, or your site's home page if it's behind a paywall.</li>
+  <li><b>URL(s) to the infringing material:</b> open the @FairUse_Szn post, click the post it quotes, and copy that post's address
+    (it looks like <code>https://x.com/name/status/123…</code>). One per line; you can report several posts in one form.</li>
+  <li><b>Describe infringement:</b> for example "The post reproduces my copyrighted content as a screenshot without permission."</li>
+  <li>Read and tick the three statements, type your full name as your signature, and submit.</li>
+</ol>
+
+<h2>What happens next</h2>
+<p>X reviews the report and emails you. If it agrees, it removes the post and tells the person who posted it, who can file a counter-notice.
+Your name and the notice may be shared with them and published in the <a href="https://lumendatabase.org/">Lumen database</a>, as X does with all copyright notices.</p>
+
+<footer class="muted">
+  <p>This page and the extension are independent and aren't affiliated with, endorsed by, or sponsored by X Corp.
+  Questions: <a href="mailto:fair-use-szn@proton.me">fair-use-szn@proton.me</a></p>
+</footer>
+
+<script>
+  // Set this to the Chrome Web Store link once the extension is approved.
+  const EXTENSION_URL = '';
+  if (EXTENSION_URL) {
+    const p = document.getElementById('ext');
+    p.innerHTML = '<a class="btn" href="' + EXTENSION_URL + '">Add DMCA Form Helper to Chrome</a>';
+  }
+</script>
+</body>
+</html>
