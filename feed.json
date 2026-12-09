@@ -54,6 +54,21 @@
   ],
   "posts": [
     {
+      "id": "2130454401567346933",
+      "url": "https://x.com/VictorsDucky/status/2130454401567346933",
+      "handle": "VictorsDucky",
+      "name": "VictorsDucky",
+      "created": "2026-12-09T00:08:05.000Z",
+      "text": "Scam Webb strikes again",
+      "image": "https://pbs.twimg.com/media/HZDk_LUXQAAX5QR.jpg",
+      "sites": [
+        "247wolverine"
+      ],
+      "people": [
+        "247wolverine:samwebb77"
+      ]
+    },
+    {
       "id": "2130110062790332650",
       "url": "https://x.com/intrinsicvalyou/status/2130110062790332650",
       "handle": "intrinsicvalyou",
@@ -220,5 +235,5 @@
       ]
     }
   ],
-  "updated": "2026-12-08T03:09:35.336Z"
+  "updated": "2026-12-09T02:33:46.028Z"
 }
