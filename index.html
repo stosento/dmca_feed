@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Reporting copied content on X · DMCA Takedown Watch">
 <meta name="twitter:description" content="How writers and sites tagged by @FairUse_Szn can file a copyright report with X, plus a free Chrome extension that fills in the form.">
 <meta name="twitter:image" content="https://stosento.github.io/dmca_feed/logo-512.png">
-<link rel="stylesheet" href="style.css?v=13">
+<link rel="stylesheet" href="style.css?v=14">
 </head>
 <body>
 <header class="brand">
@@ -27,37 +27,75 @@
   <div>
     <div class="name">DMCA<span>Takedown Watch</span></div>
     <div class="by">An independent project by <a href="https://x.com/StephenToski">@StephenToski</a></div>
-    <div class="handle">X: <a href="https://x.com/FairUse_Szn">@FairUse_Szn</a></div>
+    <div class="handle">X: <a class="fu" href="https://x.com/FairUse_Szn">@FairUse_Szn</a></div>
   </div>
 </header>
 <nav class="tabs" aria-label="Pages">
   <a href="./" aria-current="page">Overview</a>
   <a href="feed/">Am I affected?</a>
-  <a href="tutorials/">Step-by-step tutorials</a>
+  <a href="tutorials/">Setup guide</a>
+  <a href="help/">How can I help?</a>
 </nav>
 
 <h1>Reporting copied content on X</h1>
-<p class="lead">If @FairUse_Szn tagged you, someone posted a screenshot of content from your site or your writing. If it's your work and you didn't allow it, you can ask X to take it down with a copyright (DMCA) report.<a href="#fn" class="fnref" aria-label="See footnote">*</a></p>
+
+<section class="about">
+  <h2>What is this?</h2>
+  <p>An auditing project built to give content creators in the Michigan media space tools to protect their copyrighted material.
+  <a class="fu" href="https://x.com/FairUse_Szn">@FairUse_Szn</a> flags posts on X that share screenshots of paywalled or original work, and tags the writers and sites they came from.</p>
+</section>
+
+<ol class="steps">
+  <li><a href="#check"><span class="num">1</span> Check if my account is affected</a></li>
+  <li><a href="#affected"><span class="num">2</span> I'm affected, what do I do?</a></li>
+  <li><a href="#submitted"><span class="num">3</span> I've submitted the form on X, now what?</a></li>
+</ol>
+
+<h2 class="step" id="check"><span class="num">1</span> Check if my account is affected</h2>
+<p>If <a class="fu" href="https://x.com/FairUse_Szn">@FairUse_Szn</a> tagged you, someone posted a screenshot of content from your site or your writing. Look up your X handle, your site's X handle or your site's website to see every flagged post.</p>
 <p><a class="btn" href="feed/">Am I affected? Check your handle or site</a></p>
 
-<h2 id="extension">Free Chrome Extension</h2>
-<p><span class="pill">Live</span> DMCA Form Helper is now available in the Chrome Web Store. It fills in X's form for you: save your details once, type your X handle,
-and it lists the posts @FairUse_Szn has flagged that tagged you. Tick the ones to report and it adds their links and writes the descriptions.
-You check everything, sign, and press Submit yourself.</p>
+<h2 class="step" id="affected"><span class="num">2</span> I'm affected, what do I do?</h2>
+<p>If it's your work and you didn't allow it, you can ask X to take it down with a copyright (DMCA) report.<a href="#fn" class="fnref" aria-label="See footnote">*</a>
+The free <b>DMCA Form Helper</b> Chrome extension <span class="pill">Live</span> does most of the typing for you:</p>
+
+<div class="carousel" id="extension" aria-roledescription="carousel" aria-label="How the extension works">
+  <div class="slides" tabindex="0">
+    <figure><img src="img/step-1.jpg" width="1280" height="800" alt="Step 1, set it up in a minute: the extension's popup, where you enter your X handle, your organization's handle and your details once."></figure>
+    <figure><img src="img/step-2.jpg" width="1280" height="800" loading="lazy" alt="Step 2, your details filled in for you: X's copyright form with your name, company and job title already filled and outlined in orange."></figure>
+    <figure><img src="img/step-3.jpg" width="1280" height="800" loading="lazy" alt="Step 3, pick the posts to report: the panel on the form lists called-out posts, and ticking one adds its link."></figure>
+    <figure><img src="img/step-4.jpg" width="1280" height="800" loading="lazy" alt="Step 4, works right on X's copyright form: you still review every field, tick the statements and submit yourself."></figure>
+  </div>
+  <div class="cnav">
+    <button type="button" class="prev" aria-label="Previous screenshot">&#8249;</button>
+    <div class="dots"></div>
+    <button type="button" class="next" aria-label="Next screenshot">&#8250;</button>
+  </div>
+</div>
+
+<ul>
+  <li><b>Save your details once.</b> Every time you open X's copyright form, they're filled in.</li>
+  <li><b>Pick the posts.</b> It lists the posts <a class="fu" href="https://x.com/FairUse_Szn">@FairUse_Szn</a> flagged that tagged you or your outlet. Tick them and it adds the links and writes the descriptions.</li>
+  <li><b>You stay in control.</b> You check everything, tick the statements, sign and press Submit yourself.</li>
+</ul>
 
 <div class="box">
   <b>The extension is unlisted, so you'll need the link from us.</b> To get it:
   <ul>
     <li>Email <a href="mailto:fair-use-szn@proton.me?subject=DMCA%20Form%20Helper%20link">fair-use-szn@proton.me</a>, or</li>
-    <li>Send a DM to <a href="https://x.com/FairUse_Szn">@FairUse_Szn</a> on X (DMs are open).</li>
+    <li>Send a DM to <a class="fu" href="https://x.com/FairUse_Szn">@FairUse_Szn</a> on X (DMs are open).</li>
   </ul>
   <p class="muted">Tell us which site or writer you're with. Desktop Chrome, Edge or Brave only. Your details stay in your browser. <a href="privacy/">Privacy policy</a>.</p>
 </div>
-<p><a class="btn" href="tutorials/#install">See how to set it up</a></p>
+<p><a class="btn" href="tutorials/#install">See the setup guide</a></p>
 
-<h2>What happens next</h2>
-<p>X reviews the report and emails you. If it agrees, it removes the post and tells the person who posted it, who can file a counter-notice.
-Your name and the notice may be shared with them and published in the <a href="https://lumendatabase.org/">Lumen database</a>, as X does with all copyright notices.</p>
+<h2 class="step" id="submitted"><span class="num">3</span> I've submitted the form on X, now what?</h2>
+<ul>
+  <li><b>Mark it as submitted.</b> In the extension's panel, click <b>Mark as submitted</b> so those posts drop off your list and you don't report them twice.</li>
+  <li><b>Watch your email.</b> X reviews the report and emails you. If it agrees, it removes the post and tells the person who posted it, who can file a counter-notice.</li>
+  <li><b>Know what's shared.</b> Your name and the notice may be shared with the poster and published in the <a href="https://lumendatabase.org/">Lumen database</a>, as X does with all copyright notices.</li>
+  <li><b>New callouts keep coming.</b> Check back, or follow <a class="fu" href="https://x.com/FairUse_Szn">@FairUse_Szn</a>. New flagged posts show up in the extension's list automatically.</li>
+</ul>
 
 <p id="fn" class="footnote">* Only report work you own (or that you're authorized to act for, such as your employer's). A DMCA notice is a legal statement you sign under penalty of perjury. This page isn't legal advice.</p>
 
@@ -68,5 +106,34 @@ Your name and the notice may be shared with them and published in the <a href="h
   <p>This page and the extension are independent and aren't affiliated with, endorsed by, or sponsored by X Corp.</p>
   </div>
 </footer>
+<script>
+(function () {
+  const root = document.getElementById('extension');
+  const track = root.querySelector('.slides');
+  const slides = [...track.children];
+  const dots = root.querySelector('.dots');
+  let current = 0;
+  slides.forEach((s, i) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.setAttribute('aria-label', 'Screenshot ' + (i + 1) + ' of ' + slides.length);
+    b.addEventListener('click', () => go(i));
+    dots.appendChild(b);
+  });
+  function go(i) {
+    i = (i + slides.length) % slides.length;
+    track.scrollTo({ left: slides[i].offsetLeft - track.offsetLeft, behavior: 'smooth' });
+  }
+  function mark() {
+    current = Math.round(track.scrollLeft / track.clientWidth);
+    [...dots.children].forEach((d, i) => d.setAttribute('aria-current', i === current ? 'true' : 'false'));
+  }
+  track.addEventListener('scroll', () => requestAnimationFrame(mark), { passive: true });
+  track.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); go(current + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(current - 1); } });
+  root.querySelector('.prev').addEventListener('click', () => go(current - 1));
+  root.querySelector('.next').addEventListener('click', () => go(current + 1));
+  mark();
+})();
+</script>
 </body>
 </html>
