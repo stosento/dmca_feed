@@ -128,3 +128,5 @@ ol.rows>li{margin:12px 0}
 .tb{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#3c4043;color:#e8eaed;vertical-align:-7px;margin:0 2px}
 .tb img{width:16px;height:16px}
 .col img{display:block;max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px;margin:10px 0 12px}
+.intro{margin-top:30px}.intro h1{margin-top:0}
+figure.shot:not(.callout){max-width:560px}
