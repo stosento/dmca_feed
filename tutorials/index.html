@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Setup guide · DMCA Takedown Watch">
 <meta name="twitter:description" content="Guides for installing DMCA Form Helper, reporting posts, and filing for your organization.">
 <meta name="twitter:image" content="https://stosento.github.io/dmca_feed/logo-512.png">
-<link rel="stylesheet" href="../style.css?v=16">
+<link rel="stylesheet" href="../style.css?v=17">
 </head>
 <body>
 <header class="brand">
@@ -44,57 +44,63 @@
 <details class="tut" id="install">
   <summary><h2>1. Install the extension</h2></summary>
   <p class="muted">Compatible with: desktop Chrome, Edge or Brave. Phones and tablets can't run extensions.</p>
-  <ol>
+  <ol class="rows">
     <li>Get the link: the extension is unlisted, so email <a href="mailto:fair-use-szn@proton.me?subject=DMCA%20Form%20Helper%20link">fair-use-szn@proton.me</a> or DM <a class="fu" href="https://x.com/FairUse_Szn" target="_blank" rel="noopener">@FairUse_Szn</a> and we'll send it, free of charge.</li>
     <li>Open the link on your computer. It goes to the <b>DMCA Form Helper</b> page in the Chrome Web Store.</li>
-    <li>Click <img class="btn-shot" src="../img/add-to-chrome.png" width="147" height="40" alt="Add to Chrome">, then <b>Add extension</b>. Chrome asks to let it read and change data on help.x.com: that's the only site it works on, where it fills the form.
-      <div class="shots">
-        <img src="../img/add-dialog.png" width="421" height="179" loading="lazy" alt="Chrome's dialog: Add DMCA Form Helper? It can read and change your data on help.x.com. Buttons: Cancel, Add extension.">
-        <img src="../img/added.png" width="317" height="130" loading="lazy" alt="Chrome's message: DMCA Form Helper has been added to Chrome.">
-      </div></li>
-    <li>Click the puzzle-piece icon at the top right of Chrome and click the pin next to <b>DMCA Form Helper</b>, so its icon <img class="inline-icon" src="../img/ext-icon.png" width="22" height="22" alt="DMCA Form Helper icon"> stays in the toolbar.
-      <div class="shots"><img src="../img/pin.png" width="321" height="291" loading="lazy" alt="Chrome's Extensions menu, opened from the puzzle-piece icon, with the pin button next to DMCA Form Helper."></div></li>
+    <li><div class="row"><div>Click <img class="btn-shot" src="../img/add-to-chrome.png" width="147" height="40" alt="Add to Chrome">, then <img class="btn-shot" src="../img/add-extension.png" width="122" height="36" alt="Add extension">.
+      Chrome asks to let it read and change data on help.x.com: that's the only site it works on, where it fills the form.</div>
+      <img class="shot-r" src="../img/add-dialog.png" width="421" height="179" loading="lazy" alt="Chrome's dialog: Add DMCA Form Helper? It can read and change your data on help.x.com. Buttons: Cancel, Add extension."></div></li>
+    <li><div class="row"><div>Once it's been added, you should see a confirmation message.</div>
+      <img class="shot-r" src="../img/added.png" width="317" height="130" loading="lazy" alt="Chrome's message: DMCA Form Helper has been added to Chrome."></div></li>
+    <li><div class="row"><div>Click the puzzle-piece icon <span class="tb" role="img" aria-label="puzzle piece"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20.5 11H19V7c0-1.1-.9-2-2-2h-4V3.5a2.5 2.5 0 0 0-5 0V5H4a2 2 0 0 0-2 2v3.8h1.5a2.7 2.7 0 0 1 0 5.4H2V20a2 2 0 0 0 2 2h3.8v-1.5a2.7 2.7 0 0 1 5.4 0V22H17a2 2 0 0 0 2-2v-4h1.5a2.5 2.5 0 0 0 0-5z"/></svg></span> at the top right of Chrome, then click the pin next to <b>DMCA Form Helper</b>. Its icon <span class="tb"><img src="../img/toolbar-icon.png" width="16" height="16" alt="DMCA Form Helper icon"></span> now stays in the toolbar.</div>
+      <img class="shot-r" src="../img/pin.png" width="321" height="291" loading="lazy" alt="Chrome's Extensions menu, opened from the puzzle-piece icon, with the pin button next to DMCA Form Helper."></div></li>
   </ol>
 </details>
 
 <details class="tut" id="setup">
   <summary><h2>2. Save your details</h2></summary>
-  <p class="muted">Once. They're saved only in your browser and never sent anywhere.</p>
+  <p class="muted">This step only needs to be performed once. The information is saved only in your browser and never sent anywhere.</p>
   <ol>
-    <li>Click the extension's icon.</li>
-    <li>Under <b>Find the posts that concern you</b>, type your X handle, for example <code>@yourname</code>. The popup shows how many flagged posts tagged you.</li>
-    <li>Fill in your details: the copyright owner's name (you, or your company), your name, company, job title, address, country and phone. Country is a list with United States picked already; for the US and Canada, pick your state or province from the list. Type the phone number any way you like. Leave anything you don't want filled blank.</li>
+    <li>Click the extension's icon <span class="tb"><img src="../img/toolbar-icon.png" width="16" height="16" alt="DMCA Form Helper icon"></span> in Chrome's toolbar. Its settings open.</li>
+    <li>Under <b>Find the posts that concern you</b>, set it up for how you're filing:
+      <div class="cols">
+        <div class="col" id="yourself">
+          <h3>For myself</h3>
+          <p class="muted">You wrote it, or you own the site.</p>
+          <ol>
+            <li>Type your X handle, for example <code>@yourname</code>.</li>
+            <li>Leave <b>I'm also filing for my organization's writers</b> unticked.</li>
+            <li>Below, put yourself (or your company, if it owns the work) as the copyright owner.</li>
+          </ol>
+          <img src="../img/popup-self.png" width="395" height="541" loading="lazy" alt="The extension's settings filled in for a writer filing for themselves: X handle @Balas_Wolverine, organization box unticked. It shows 13 called-out posts for that handle.">
+        </div>
+        <div class="col" id="organization">
+          <h3>On behalf of someone else</h3>
+          <p class="muted">For example a site admin, editor or legal staff filing for their writers. Make sure you're authorized to act for the copyright owner.</p>
+          <ol>
+            <li>Type your own X handle.</li>
+            <li>Tick <b>I'm also filing for my organization's writers</b>, and enter the organization's X handle or website (<code>@yoursite</code> or <code>yoursite.com</code>).</li>
+            <li>Below, put the organization (or the writer) as the copyright owner and yourself as the person filing.</li>
+          </ol>
+          <img src="../img/popup-org.png" width="431" height="535" loading="lazy" alt="The extension's settings filled in for filing on behalf of an organization: your own X handle, the organization box ticked, and @bluebyninety as the organization. It shows 1 called-out post for Blue By 90.">
+        </div>
+      </div>
+      The popup shows how many flagged posts match. The extension also uses this choice to pick the right option at the top of X's form.</li>
+    <li>Fill in the rest of your details: your name, company, job title, address, country and phone. Country is a list with United States picked already; for the US and Canada, pick your state or province from the list. Type the phone number any way you like. Leave anything you don't want filled blank.</li>
     <li>Click <b>Save</b>.</li>
   </ol>
 </details>
 
 <details class="tut" id="report">
   <summary><h2>3. Report posts with the extension</h2></summary>
-  <div class="cols">
-    <div class="col" id="yourself">
-      <h3>Submitting for myself</h3>
-      <p class="muted">You wrote it, or you own the site.</p>
-      <ol>
-        <li>In the extension's popup, type your X handle. Leave <b>I'm also filing for my organization's writers</b> unticked.</li>
-        <li>In your details, put yourself (or your company, if it owns the work) as the copyright owner.</li>
-        <li>Sign in to X, click the extension's icon and click <b>Open the DMCA form</b>. Keep "I am the copyright owner" selected at the top.</li>
-      </ol>
-    </div>
-    <div class="col" id="organization">
-      <h3>Submitting on behalf of someone else</h3>
-      <p class="muted">For example a site admin, editor or legal staff reporting for their writers. Make sure you're authorized to act for the copyright owner.</p>
-      <ol>
-        <li>In the popup, type your own handle, tick <b>I'm also filing for my organization's writers</b>, and enter the organization's X handle or website (<code>@yoursite</code> or <code>yoursite.com</code>).</li>
-        <li>In your details, put the organization (or the writer) as the copyright owner and yourself as the person filing.</li>
-        <li>Sign in to X, click the extension's icon and click <b>Open the DMCA form</b>. At the top, under "Please verify who is being affected by this", pick the authorized-representative option.</li>
-      </ol>
-    </div>
-  </div>
-  <h3>Then, either way</h3>
-  <ol start="4">
-    <li>Wait a few seconds. Your details fill in and are outlined in orange. "Where is this infringement happening?" is set to X and "Type of copyrighted work" to Image/Photograph. A panel at the bottom right lists what was filled.</li>
-    <li>In the panel, under <b>Posts to report</b>, tick the posts that copied the work. Use <b>Open post</b> to check one first. When filing for an organization, each post shows which writer it tagged.</li>
-    <li>Click <b>Add to the form</b>. Their links go into "URL(s) to the infringing material", and the three description boxes are written for you. To take a post back out, untick it.</li>
+  <ol class="rows">
+    <li>Go to X's copyright form: sign in to X, click the extension's icon <span class="tb"><img src="../img/toolbar-icon.png" width="16" height="16" alt="DMCA Form Helper icon"></span> and click <b>Open the DMCA form</b>. It opens the right version of the form for how you set it up in step 2 ("I am the copyright owner" or "I am an authorized representative").</li>
+    <li><div class="row"><div>Wait a few seconds. Your details fill in and are outlined in orange. "Where is this infringement happening?" is set to X and "Type of copyrighted work" to Image/Photograph. A <b>DMCA Form Helper</b> panel opens at the bottom right, showing what was filled and the <b>Posts to report</b>.</div>
+      <img class="shot-r" src="../img/panel.png" width="577" height="419" loading="lazy" alt="The DMCA Form Helper panel on X's form: Filled 12 of 12 saved fields. Under Posts to report, a called-out post with its image, date and an Open post link."></div></li>
+    <li><div class="row"><div>Tick the posts that copied the work. Use <b>Open post</b> to check one first. When filing for an organization, each post shows which writer it tagged.</div>
+      <img class="shot-r" src="../img/tick-posts.png" width="564" height="450" loading="lazy" alt="The Posts to report list with two posts ticked."></div></li>
+    <li><div class="row"><div>Click <img class="btn-shot" src="../img/add-n-to-form.png" width="155" height="38" alt="Add 2 to the form">. Their links go into "URL(s) to the infringing material", the three description boxes are written for you, and each post is marked <b>In the form</b>. To take a post back out, untick it.</div>
+      <img class="shot-r" src="../img/in-the-form.png" width="572" height="460" loading="lazy" alt="The two ticked posts now labeled In the form."></div></li>
     <li>Read every field and fix anything that's wrong. The descriptions are a starting point: edit them freely.</li>
     <li>Read and tick the three statements, type your full name as the signature, and press <b>Submit</b>. The extension never does these for you.</li>
   </ol>
@@ -103,13 +109,13 @@
 
 <details class="tut" id="after">
   <summary><h2>4. After you submit</h2></summary>
-  <ol>
-    <li>Back in the panel, click <b>Mark as submitted</b>. Those posts are hidden from your list from then on, so you don't report them twice.</li>
-    <li>Marked one by mistake? Click <b>Undo</b> right away, or <b>Show submitted posts</b> and then <b>Unmark</b>.</li>
+  <ol class="rows">
+    <li><div class="row"><div>Back in the panel, click <b>Mark as submitted</b>. Those posts are marked <b>Submitted</b> with the date and hidden from your list from then on, so you don't report them twice.
+      Marked one by mistake? Click <b>Undo</b> right away, or <b>Show submitted posts</b> and then <b>Unmark</b>.</div>
+      <img class="shot-r" src="../img/submitted.png" width="537" height="381" loading="lazy" alt="Two posts labeled Submitted Dec 9, with Unmark links, and the message: Marked 2 posts as submitted. They're hidden from this list now. Undo."></div></li>
     <li>X emails you about the report. If it removes the post, the person who posted it is told and can file a counter-notice.</li>
   </ol>
 </details>
-
 
 <details class="tut" id="trouble">
   <summary><h2>5. If something doesn't work</h2></summary>

@@ -118,3 +118,13 @@ figure.shot figcaption{color:var(--muted);font-size:13px;margin-top:6px}
 .shots{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start;margin:10px 0 6px}
 .shots img{max-width:min(100%,360px)}
 .btn-shot{height:28px;width:auto;vertical-align:middle}
+
+/* Setup guide: text left, screenshot right; toolbar icons */
+ol.rows>li{margin:12px 0}
+.row{display:grid;grid-template-columns:1fr minmax(0,300px);gap:20px;align-items:start}
+.row>div{min-width:0}
+.shot-r{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px}
+@media (max-width:720px){.row{grid-template-columns:1fr}.shot-r{max-width:340px}}
+.tb{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#3c4043;color:#e8eaed;vertical-align:-7px;margin:0 2px}
+.tb img{width:16px;height:16px}
+.col img{display:block;max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px;margin:10px 0 12px}
