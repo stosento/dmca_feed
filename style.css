@@ -100,3 +100,9 @@ table.fix th,table.fix td{text-align:left;vertical-align:top;padding:10px 12px;b
 table.fix th{color:var(--gold);font-size:13px;letter-spacing:.08em;text-transform:uppercase}
 table.fix td:first-child{width:34%;font-weight:700;color:#fff}
 @media (max-width:560px){table.fix td:first-child{width:40%}}
+
+/* Icon bullets (Overview step 3) */
+ul.icons{list-style:none;padding:0;margin:14px 0;display:grid;gap:12px}
+ul.icons li{display:flex;gap:14px;align-items:flex-start;margin:0}
+.ico{flex:none;display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--gold-soft);color:var(--gold);margin-top:2px}
+.inline-icon{vertical-align:-5px;border-radius:4px;margin:0 2px}
