@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:site" content="@FairUse_Szn">
 <meta name="twitter:image" content="https://stosento.github.io/dmca_feed/logo-512.png">
-<link rel="stylesheet" href="../style.css?v=13">
+<link rel="stylesheet" href="../style.css?v=14">
 </head>
 <body>
 <header class="brand">
@@ -25,24 +25,26 @@
   <div>
     <div class="name">DMCA<span>Takedown Watch</span></div>
     <div class="by">An independent project by <a href="https://x.com/StephenToski">@StephenToski</a></div>
-    <div class="handle">X: <a href="https://x.com/FairUse_Szn">@FairUse_Szn</a></div>
+    <div class="handle">X: <a class="fu" href="https://x.com/FairUse_Szn">@FairUse_Szn</a></div>
   </div>
 </header>
 <nav class="tabs" aria-label="Pages">
   <a href="../">Overview</a>
   <a href="./" aria-current="page">Am I affected?</a>
-  <a href="../tutorials/">Step-by-step tutorials</a>
+  <a href="../tutorials/">Setup guide</a>
+  <a href="../help/">How can I help?</a>
 </nav>
 
 <h1>Am I affected?</h1>
-<p class="lead">Enter your X handle, or your site's X handle or website, to see whether @FairUse_Szn has flagged posts that may copy your work.</p>
+<p class="lead">Enter your X handle, your site's X handle, or your site URL.</p>
+<p>This cross-references the account or site to see if <a class="fu" href="https://x.com/FairUse_Szn">@FairUse_Szn</a> has flagged posts that may have infringed on your copyrighted material.</p>
 
 <form id="lookup" class="lookup" autocomplete="off">
   <label for="q" class="sr">X handle or website</label>
   <input id="q" type="search" placeholder="@yourhandle or yoursite.com" spellcheck="false" required>
   <button class="btn" type="submit">Check</button>
 </form>
-<p class="muted">Only exact matches are shown, so you need to know the handle or website. Nothing you type leaves your browser.</p>
+<p class="muted">Only exact matches are shown. Nothing you type leaves your browser.</p>
 
 <div id="result" aria-live="polite"></div>
 <p id="updated" class="muted"></p>
@@ -108,7 +110,7 @@
     next.append(document.createTextNode('If any of it is your work, the free Chrome extension lists these posts and fills in X\'s form for you. '));
     const a1 = el('a', null, 'How to get it'); a1.href = '../#extension'; next.appendChild(a1);
     next.appendChild(document.createTextNode(' · '));
-    const a2 = el('a', null, 'Step-by-step tutorials'); a2.href = '../tutorials/'; next.appendChild(a2);
+    const a2 = el('a', null, 'Setup guide'); a2.href = '../tutorials/'; next.appendChild(a2);
     card.appendChild(next);
     box.appendChild(card);
   }
