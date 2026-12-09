@@ -113,7 +113,7 @@
     box.appendChild(card);
   }
 
-  fetch('../feed.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(f => {
+  fetch('https://fairuse-cache.stephen-osentoski.workers.dev/v1/feed').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(f => {
     if (!f || !Array.isArray(f.posts) || !Array.isArray(f.sites)) throw new Error('bad feed');
     f.sites = f.sites.map(s => ({ ...s, people: Array.isArray(s.people) ? s.people : [] }));
     f.posts = f.posts.map(p => ({ ...p, sites: Array.isArray(p.sites) ? p.sites : [], people: Array.isArray(p.people) ? p.people : [] }));
