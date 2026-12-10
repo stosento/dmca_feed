@@ -42,10 +42,11 @@
 
 <form id="lookup" class="lookup" autocomplete="off">
   <label for="q" class="sr">X handle or website</label>
-  <input id="q" type="search" placeholder="@yourhandle or yoursite.com" spellcheck="false" required>
+  <input id="q" type="search" list="known" placeholder="@yourhandle or yoursite.com" spellcheck="false" required>
+  <datalist id="known"></datalist>
   <button class="btn" type="submit">Check</button>
 </form>
-<p class="muted">Only exact matches are shown. Nothing you type leaves your browser.</p>
+<p class="muted">Start typing to see the writers and sites with flagged posts. Nothing you type leaves your browser.</p>
 
 <div id="result" aria-live="polite"></div>
 <p id="updated" class="muted"></p>
@@ -82,6 +83,23 @@
     const sk = new Set(sites.map(s => s.key));
     const posts = feed.posts.filter(p => p.people.some(k => wk.has(k) || sk.has(k.split(':')[0])) || p.sites.some(k => sk.has(k)));
     return { writers, sites, posts };
+  }
+
+  // Suggestions for the box: only writers and sites that have at least one flagged post.
+  const suggestions = new Set();
+  function fillSuggestions() {
+    const opts = [];
+    const add = (value, label) => { if (!suggestions.has(value.toLowerCase())) { suggestions.add(value.toLowerCase()); opts.push([value, label]); } };
+    for (const s of feed.sites) {
+      const writers = s.people.filter(u => feed.posts.some(p => p.people.includes(u.key)));
+      const flagged = writers.length || feed.posts.some(p => p.sites.includes(s.key));
+      for (const u of writers) add('@' + u.handle, u.name + ' · ' + s.name);
+      if (!flagged) continue;
+      add('@' + s.handle, s.name);
+      if (s.url) add(domain(s.url), s.name + ' website');
+    }
+    opts.sort((a, b) => a[1].localeCompare(b[1]));
+    $('known').replaceChildren(...opts.map(([value, label]) => { const o = document.createElement('option'); o.value = value; o.label = label; return o; }));
   }
 
   function show(raw) {
@@ -121,10 +139,16 @@
     f.sites = f.sites.map(s => ({ ...s, people: Array.isArray(s.people) ? s.people : [] }));
     f.posts = f.posts.map(p => ({ ...p, sites: Array.isArray(p.sites) ? p.sites : [], people: Array.isArray(p.people) ? p.people : [] }));
     feed = f;
+    fillSuggestions();
     if (f.updated) $('updated').textContent = 'List updated ' + new Date(f.updated).toLocaleString([], { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) + '.';
     const q = new URLSearchParams(location.search).get('q');
     if (q) { $('q').value = q; show(q); }
   }).catch(() => { $('result').replaceChildren(el('p', 'muted', "Couldn't load the list. Try reloading the page.")); });
+
+  // Picking a suggestion shows its result straight away.
+  $('q').addEventListener('input', () => {
+    if (feed && suggestions.has($('q').value.trim().toLowerCase())) show($('q').value);
+  });
 
   $('lookup').addEventListener('submit', e => {
     e.preventDefault();
