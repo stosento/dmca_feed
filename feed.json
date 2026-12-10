@@ -40,6 +40,11 @@
           "key": "on3:conoroneill_di",
           "name": "Conor O'Neill",
           "handle": "ConorONeill_DI"
+        },
+        {
+          "key": "on3:wake_on3",
+          "name": "Wake_On3",
+          "handle": "Wake_On3"
         }
       ]
     },
@@ -70,7 +75,9 @@
         "on3"
       ],
       "people": [
-        "on3:balas_wolverine"
+        "on3:balas_wolverine",
+        "on3:wake_on3",
+        "on3:conoroneill_di"
       ]
     },
     {
@@ -300,5 +307,5 @@
       ]
     }
   ],
-  "updated": "2026-12-09T18:46:22.819Z"
+  "updated": "2026-12-10T02:22:40.023Z"
 }
