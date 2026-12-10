@@ -64,6 +64,21 @@
   ],
   "posts": [
     {
+      "id": "2131087164457042081",
+      "url": "https://x.com/VictorsDucky/status/2131087164457042081",
+      "handle": "VictorsDucky",
+      "name": "VictorsDucky",
+      "created": "2026-12-10T18:02:28.000Z",
+      "text": "@Tj_Ronin This was about 2 hour before",
+      "image": "https://pbs.twimg.com/media/HZMkevTX0AEGnG6.jpg",
+      "sites": [
+        "on3"
+      ],
+      "people": [
+        "on3:conoroneill_di"
+      ]
+    },
+    {
       "id": "2131083950353522968",
       "url": "https://x.com/VictorsDucky/status/2131083950353522968",
       "handle": "VictorsDucky",
@@ -367,5 +382,5 @@
       ]
     }
   ],
-  "updated": "2026-12-10T17:52:37.829Z"
+  "updated": "2026-12-10T21:44:08.988Z"
 }
