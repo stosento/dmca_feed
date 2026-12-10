@@ -86,7 +86,15 @@
   }
 
   // Suggestions for the box: only writers and sites that have at least one flagged post.
+  // They're offered only once 3 characters are typed (not counting a leading @), so clicking
+  // into the box doesn't list everyone.
   const suggestions = new Set();
+  let options = [];
+  const MIN_CHARS = 3;
+  function offerSuggestions() {
+    const typed = $('q').value.trim().replace(/^@/, '');
+    $('known').replaceChildren(...(typed.length >= MIN_CHARS ? options : []));
+  }
   function fillSuggestions() {
     const opts = [];
     const add = (value, label) => { if (!suggestions.has(value.toLowerCase())) { suggestions.add(value.toLowerCase()); opts.push([value, label]); } };
@@ -99,7 +107,8 @@
       if (s.url) add(domain(s.url), s.name + ' website');
     }
     opts.sort((a, b) => a[1].localeCompare(b[1]));
-    $('known').replaceChildren(...opts.map(([value, label]) => { const o = document.createElement('option'); o.value = value; o.label = label; return o; }));
+    options = opts.map(([value, label]) => { const o = document.createElement('option'); o.value = value; o.label = label; return o; });
+    offerSuggestions();
   }
 
   function show(raw) {
@@ -147,6 +156,7 @@
 
   // Picking a suggestion shows its result straight away.
   $('q').addEventListener('input', () => {
+    offerSuggestions();
     if (feed && suggestions.has($('q').value.trim().toLowerCase())) show($('q').value);
   });
 
