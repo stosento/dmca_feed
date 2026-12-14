@@ -74,6 +74,21 @@
   ],
   "posts": [
     {
+      "id": "2132230791794925887",
+      "url": "https://x.com/VictorsDucky/status/2132230791794925887",
+      "handle": "VictorsDucky",
+      "name": "VictorsDucky",
+      "created": "2026-12-13T21:46:50.000Z",
+      "text": "Well 😎",
+      "image": "https://pbs.twimg.com/media/HZc0muYW4AA4n7X.jpg",
+      "sites": [
+        "on3"
+      ],
+      "people": [
+        "on3:conoroneill_di"
+      ]
+    },
+    {
       "id": "2132204117078716669",
       "url": "https://x.com/Underwood_SZN/status/2132204117078716669",
       "handle": "Underwood_SZN",
@@ -452,5 +467,5 @@
       ]
     }
   ],
-  "updated": "2026-12-14T02:26:36.554Z"
+  "updated": "2026-12-14T02:27:12.895Z"
 }
