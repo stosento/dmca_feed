@@ -74,6 +74,21 @@
   ],
   "posts": [
     {
+      "id": "2132317350842302811",
+      "url": "https://x.com/DylanEveryday/status/2132317350842302811",
+      "handle": "DylanEveryday",
+      "name": "Official Ohio State DG",
+      "created": "2026-12-14T03:30:47.000Z",
+      "text": "Birm: I called Jeremiah Smith a petulant child\n\n“I dont take it back” 😭",
+      "image": "https://pbs.twimg.com/media/HZeDVCsXAAA294Q.jpg",
+      "sites": [
+        "on3"
+      ],
+      "people": [
+        "on3:birm"
+      ]
+    },
+    {
       "id": "2132230791794925887",
       "url": "https://x.com/VictorsDucky/status/2132230791794925887",
       "handle": "VictorsDucky",
@@ -467,5 +482,5 @@
       ]
     }
   ],
-  "updated": "2026-12-14T02:27:12.895Z"
+  "updated": "2026-12-14T03:47:54.051Z"
 }
