@@ -3,10 +3,18 @@
   "account": "FairUse_Szn",
   "sites": [
     {
+      "key": "247sports",
+      "name": "247Sports",
+      "handle": "247Sports",
+      "url": "https://247sports.com",
+      "people": []
+    },
+    {
       "key": "247wolverine",
       "name": "247Wolverine",
       "handle": "247Wolverine",
-      "url": "https://247sports.com",
+      "url": "",
+      "parent": "247sports",
       "people": [
         {
           "key": "247wolverine:samwebb77",
@@ -22,39 +30,52 @@
       "url": "https://on3.com",
       "people": [
         {
-          "key": "on3:balas_wolverine",
-          "name": "Chris Balas",
-          "handle": "Balas_Wolverine"
-        },
-        {
           "key": "on3:petenakos",
           "name": "Pete Nakos",
           "handle": "PeteNakos"
         },
         {
-          "key": "on3:anthonytbroome",
-          "name": "Anthony Broome",
-          "handle": "anthonytbroome"
-        },
-        {
-          "key": "on3:conoroneill_di",
-          "name": "Conor O'Neill",
-          "handle": "ConorONeill_DI"
-        },
-        {
-          "key": "on3:wake_on3",
-          "name": "Wake_On3",
-          "handle": "Wake_On3"
-        },
-        {
           "key": "on3:birm",
           "name": "Jeremy Birmingham",
           "handle": "Birm"
+        }
+      ]
+    },
+    {
+      "key": "thewolverineon3",
+      "name": "The Wolverine",
+      "handle": "TheWolverineOn3",
+      "url": "",
+      "parent": "on3",
+      "people": [
+        {
+          "key": "thewolverineon3:balas_wolverine",
+          "name": "Chris Balas",
+          "handle": "Balas_Wolverine"
         },
         {
-          "key": "on3:csayf23",
+          "key": "thewolverineon3:csayf23",
           "name": "Clayton Sayfie",
           "handle": "CSayf23"
+        },
+        {
+          "key": "thewolverineon3:anthonytbroome",
+          "name": "Anthony Broome",
+          "handle": "anthonytbroome"
+        }
+      ]
+    },
+    {
+      "key": "wake_on3",
+      "name": "Wake On3",
+      "handle": "Wake_On3",
+      "url": "",
+      "parent": "on3",
+      "people": [
+        {
+          "key": "wake_on3:conoroneill_di",
+          "name": "Conor O'Neill",
+          "handle": "ConorONeill_DI"
         }
       ]
     },
@@ -97,10 +118,11 @@
       "text": "Well 😎",
       "image": "https://pbs.twimg.com/media/HZc0muYW4AA4n7X.jpg",
       "sites": [
-        "on3"
+        "on3",
+        "wake_on3"
       ],
       "people": [
-        "on3:conoroneill_di"
+        "wake_on3:conoroneill_di"
       ]
     },
     {
@@ -112,10 +134,11 @@
       "text": "🚨🚨🚨 Michigan Football Rumor Update 🚨🚨🚨 \n\nA Wake Forest insider says he's expecting Offensive Coordinator Rob Ezell and Hesiman Finalist QB Gio Lopez to be at Michigan next year\n\nThere's no way to explain how massive this would be for Michigan",
       "image": "https://pbs.twimg.com/media/HZccWBVWIAAFtJd.jpg",
       "sites": [
-        "on3"
+        "on3",
+        "wake_on3"
       ],
       "people": [
-        "on3:conoroneill_di"
+        "wake_on3:conoroneill_di"
       ]
     },
     {
@@ -127,10 +150,11 @@
       "text": "People pay for this 😭😭",
       "image": "https://pbs.twimg.com/media/HZYsI1gWMAALnSD.jpg",
       "sites": [
-        "on3"
+        "on3",
+        "thewolverineon3"
       ],
       "people": [
-        "on3:csayf23"
+        "thewolverineon3:csayf23"
       ]
     },
     {
@@ -157,10 +181,11 @@
       "text": "👀",
       "image": "https://pbs.twimg.com/media/HZM7w7wXQAAjVRu.jpg",
       "sites": [
-        "on3"
+        "on3",
+        "wake_on3"
       ],
       "people": [
-        "on3:conoroneill_di"
+        "wake_on3:conoroneill_di"
       ]
     },
     {
@@ -172,10 +197,11 @@
       "text": "@Tj_Ronin This was about 2 hour before",
       "image": "https://pbs.twimg.com/media/HZMkevTX0AEGnG6.jpg",
       "sites": [
-        "on3"
+        "on3",
+        "wake_on3"
       ],
       "people": [
-        "on3:conoroneill_di"
+        "wake_on3:conoroneill_di"
       ]
     },
     {
@@ -187,10 +213,11 @@
       "text": "👀👀👀",
       "image": "https://pbs.twimg.com/media/HZMhjrlXcAA2C-A.jpg",
       "sites": [
-        "on3"
+        "on3",
+        "wake_on3"
       ],
       "people": [
-        "on3:conoroneill_di"
+        "wake_on3:conoroneill_di"
       ]
     },
     {
@@ -202,10 +229,11 @@
       "text": "“Tentative Itineraries for the new coach that include everything from how they’ll break the news to how the coach & his family will be introduced, how the press conference will go, etc” \n\nThis can only be Jake Dickert after he’s accepted the job\n\nThis is the final details being w",
       "image": "https://pbs.twimg.com/media/HZJx-f8XoAA8xbb.jpg",
       "sites": [
-        "on3"
+        "on3",
+        "thewolverineon3"
       ],
       "people": [
-        "on3:balas_wolverine"
+        "thewolverineon3:balas_wolverine"
       ]
     },
     {
@@ -217,10 +245,11 @@
       "text": "https://t.co/HSYex8QrDO",
       "image": "https://pbs.twimg.com/media/HZIL7VSXcAAvh4o.jpg",
       "sites": [
-        "on3"
+        "on3",
+        "wake_on3"
       ],
       "people": [
-        "on3:conoroneill_di"
+        "wake_on3:conoroneill_di"
       ]
     },
     {
@@ -232,10 +261,11 @@
       "text": "@Metaleka_ Why would I make that up?",
       "image": "https://pbs.twimg.com/media/HZHmzXKWoAAzAJN.jpg",
       "sites": [
-        "on3"
+        "on3",
+        "wake_on3"
       ],
       "people": [
-        "on3:conoroneill_di"
+        "wake_on3:conoroneill_di"
       ]
     },
     {
@@ -247,12 +277,13 @@
       "text": "https://t.co/JlNbkOdqwj",
       "image": "https://pbs.twimg.com/media/HZHgI0uWUAABOvE.jpg",
       "sites": [
-        "on3"
+        "on3",
+        "thewolverineon3",
+        "wake_on3"
       ],
       "people": [
-        "on3:balas_wolverine",
-        "on3:wake_on3",
-        "on3:conoroneill_di"
+        "thewolverineon3:balas_wolverine",
+        "wake_on3:conoroneill_di"
       ]
     },
     {
@@ -264,6 +295,7 @@
       "text": "Scam Webb strikes again",
       "image": "https://pbs.twimg.com/media/HZDk_LUXQAAX5QR.jpg",
       "sites": [
+        "247sports",
         "247wolverine"
       ],
       "people": [
@@ -279,10 +311,11 @@
       "text": "Chris Balas says Michigan moved past DeBoer\n\nThey didn’t want him. Dickert is their guy 😂💀",
       "image": "https://pbs.twimg.com/media/HZDLt3pWIAAWQnG.jpg",
       "sites": [
-        "on3"
+        "on3",
+        "thewolverineon3"
       ],
       "people": [
-        "on3:balas_wolverine"
+        "thewolverineon3:balas_wolverine"
       ]
     },
     {
@@ -294,10 +327,11 @@
       "text": "Per Chris Balas, \n\nyes I think if it is Jake Dickert, he’s early 40’s, has won with a 3 star QB and taken a 18 million dollar roster to a conference title and the playoff.. I actually have no issue with him finishing off the playoff as long as Michigan was to agree to terms befor",
       "image": "https://pbs.twimg.com/media/HZDPCRPXgAEcmhH.jpg",
       "sites": [
-        "on3"
+        "on3",
+        "thewolverineon3"
       ],
       "people": [
-        "on3:balas_wolverine"
+        "thewolverineon3:balas_wolverine"
       ]
     },
     {
@@ -309,10 +343,11 @@
       "text": "Chris Balas does not believe Sherrone Moore would be added to Dickert’s staff if he got hired at Michigan",
       "image": "https://pbs.twimg.com/media/HZDGXT-XwAAGqB5.jpg",
       "sites": [
-        "on3"
+        "on3",
+        "thewolverineon3"
       ],
       "people": [
-        "on3:balas_wolverine"
+        "thewolverineon3:balas_wolverine"
       ]
     },
     {
@@ -324,10 +359,11 @@
       "text": "I CALL BULLSHIT 🤬🤬🤬",
       "image": "https://pbs.twimg.com/media/HY-rz1dW0AAfsPM.jpg",
       "sites": [
-        "on3"
+        "on3",
+        "thewolverineon3"
       ],
       "people": [
-        "on3:balas_wolverine"
+        "thewolverineon3:balas_wolverine"
       ]
     },
     {
@@ -339,10 +375,11 @@
       "text": "Chris Balas says Ron Bellamy has been named Michigan’s interim HC\n\nWR Coach &amp; Pass Game Coordinator\n\nTemporary position held by someone the players like",
       "image": "https://pbs.twimg.com/media/HY5Kd66XMAALnJC.jpg",
       "sites": [
-        "on3"
+        "on3",
+        "thewolverineon3"
       ],
       "people": [
-        "on3:balas_wolverine"
+        "thewolverineon3:balas_wolverine"
       ]
     },
     {
@@ -354,10 +391,11 @@
       "text": "On Dickert",
       "image": "https://pbs.twimg.com/media/HY4O5O5WcAAvAfE.jpg",
       "sites": [
-        "on3"
+        "on3",
+        "thewolverineon3"
       ],
       "people": [
-        "on3:balas_wolverine"
+        "thewolverineon3:balas_wolverine"
       ]
     },
     {
@@ -369,10 +407,11 @@
       "text": "On Chesney",
       "image": "https://pbs.twimg.com/media/HY4O2UBXwAAE_7k.jpg",
       "sites": [
-        "on3"
+        "on3",
+        "thewolverineon3"
       ],
       "people": [
-        "on3:balas_wolverine"
+        "thewolverineon3:balas_wolverine"
       ]
     },
     {
@@ -384,10 +423,11 @@
       "text": "🚨 MICHIGAN RUMOR UPDATE 🚨\n\nA message board user claiming to have an Alabama source says a verbal agreement has been reached, with an announcement expected Tuesday.\n\nThe implication is that Michigan is pursuing Kalen DeBoer, while Nick Saban would spearhead Alabama’s coaching se",
       "image": "https://pbs.twimg.com/media/HY0TGiaW0AAQJ5z.jpg",
       "sites": [
-        "on3"
+        "on3",
+        "thewolverineon3"
       ],
       "people": [
-        "on3:balas_wolverine"
+        "thewolverineon3:balas_wolverine"
       ]
     },
     {
@@ -399,10 +439,11 @@
       "text": "🚨🚨🚨 Michigan Football Rumor Update🚨🚨🚨\n\nPer Chris Balas. He is expecting Michigan to fire Kyle Whittingham Sunday or Monday. \n\nHe also says there is one coach that makes the most sense. \n\nWith all the recent smoke and speculation, is Kalen DeBoer heading to Ann Arbor?",
       "image": "https://pbs.twimg.com/media/HY0GT5OWgAAmuDk.jpg",
       "sites": [
-        "on3"
+        "on3",
+        "thewolverineon3"
       ],
       "people": [
-        "on3:balas_wolverine"
+        "thewolverineon3:balas_wolverine"
       ]
     },
     {
@@ -414,10 +455,11 @@
       "text": "🚨🚨🚨 Michigan Football Rumor Update 🚨🚨🚨\n\nChris Balas says former Michigan catcher Derek Kerr is a name to know for the potential interim AD tomorrow.",
       "image": "https://pbs.twimg.com/media/HYpvzY3XEAA0xSc.jpg",
       "sites": [
-        "on3"
+        "on3",
+        "thewolverineon3"
       ],
       "people": [
-        "on3:balas_wolverine"
+        "thewolverineon3:balas_wolverine"
       ]
     },
     {
@@ -429,10 +471,11 @@
       "text": "Strange: This was all for Jay Hill to say goodbye.\n Kyle Whittingham somehow still surviving the narrative. 😬⏰",
       "image": "https://pbs.twimg.com/media/HYozIZqW8AADELZ.jpg",
       "sites": [
-        "on3"
+        "on3",
+        "thewolverineon3"
       ],
       "people": [
-        "on3:balas_wolverine"
+        "thewolverineon3:balas_wolverine"
       ]
     },
     {
@@ -444,10 +487,11 @@
       "text": "🚨 MICHIGAN RUMOR UPDATE 🚨\n\nWe now have even more conflicting information coming out of Ann Arbor.\n\nPete Nakos and Chris Balas are reporting that meetings are scheduled for 2 PM.\n\nMichigan associate AD Dave Ablauf is denying that practice has been canceled.\n\nRoss Dellenger repor",
       "image": "https://pbs.twimg.com/media/HYoqBKAW8AAa15p.jpg",
       "sites": [
-        "on3"
+        "on3",
+        "thewolverineon3"
       ],
       "people": [
-        "on3:balas_wolverine"
+        "thewolverineon3:balas_wolverine"
       ]
     },
     {
@@ -459,6 +503,7 @@
       "text": "🚨 MICHIGAN RUMOR UPDATE 🚨\n\nWe currently have conflicting information coming from two Michigan message boards regarding Kyle Whittingham’s future.\n\nBlue by Ninety is reporting that staff members have already been notified.\n\nThe Michigan Insider’s Sam Webb is reporting that his s",
       "image": "https://pbs.twimg.com/media/HYoVuccXoAAyuPO.jpg",
       "sites": [
+        "247sports",
         "247wolverine",
         "bluebyninety"
       ],
@@ -475,12 +520,13 @@
       "text": "He might get fired today 😭 He might get fired tomorrow 😱 He might get fired after that 😳\n I’m serious. Balas actually said this.\n💀 😭 💔",
       "image": "https://pbs.twimg.com/media/HYoNLQ_WoAAcWL1.jpg",
       "sites": [
-        "on3"
+        "on3",
+        "thewolverineon3"
       ],
       "people": [
-        "on3:balas_wolverine"
+        "thewolverineon3:balas_wolverine"
       ]
     }
   ],
-  "updated": "2026-12-14T03:47:54.051Z"
+  "updated": "2026-12-14T15:06:47.186Z"
 }
