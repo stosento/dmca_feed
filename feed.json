@@ -107,7 +107,8 @@
       ],
       "people": [
         "on3:birm"
-      ]
+      ],
+      "gone": null
     },
     {
       "id": "2132230791794925887",
@@ -123,7 +124,8 @@
       ],
       "people": [
         "wake_on3:conoroneill_di"
-      ]
+      ],
+      "gone": null
     },
     {
       "id": "2132204117078716669",
@@ -139,7 +141,8 @@
       ],
       "people": [
         "wake_on3:conoroneill_di"
-      ]
+      ],
+      "gone": null
     },
     {
       "id": "2131941317043454178",
@@ -155,7 +158,8 @@
       ],
       "people": [
         "thewolverineon3:csayf23"
-      ]
+      ],
+      "gone": null
     },
     {
       "id": "2131411267453845801",
@@ -170,7 +174,8 @@
       ],
       "people": [
         "on3:birm"
-      ]
+      ],
+      "gone": null
     },
     {
       "id": "2131112765049942380",
@@ -186,7 +191,8 @@
       ],
       "people": [
         "wake_on3:conoroneill_di"
-      ]
+      ],
+      "gone": null
     },
     {
       "id": "2131087164457042081",
@@ -202,7 +208,8 @@
       ],
       "people": [
         "wake_on3:conoroneill_di"
-      ]
+      ],
+      "gone": null
     },
     {
       "id": "2131083950353522968",
@@ -218,7 +225,8 @@
       ],
       "people": [
         "wake_on3:conoroneill_di"
-      ]
+      ],
+      "gone": null
     },
     {
       "id": "2130890896111513911",
@@ -234,7 +242,8 @@
       ],
       "people": [
         "thewolverineon3:balas_wolverine"
-      ]
+      ],
+      "gone": null
     },
     {
       "id": "2130778694503322104",
@@ -250,7 +259,8 @@
       ],
       "people": [
         "wake_on3:conoroneill_di"
-      ]
+      ],
+      "gone": null
     },
     {
       "id": "2130737872584274431",
@@ -266,7 +276,8 @@
       ],
       "people": [
         "wake_on3:conoroneill_di"
-      ]
+      ],
+      "gone": null
     },
     {
       "id": "2130730563678216563",
@@ -284,7 +295,8 @@
       "people": [
         "thewolverineon3:balas_wolverine",
         "wake_on3:conoroneill_di"
-      ]
+      ],
+      "gone": null
     },
     {
       "id": "2130454401567346933",
@@ -300,7 +312,8 @@
       ],
       "people": [
         "247wolverine:samwebb77"
-      ]
+      ],
+      "gone": null
     },
     {
       "id": "2130435606052278705",
@@ -316,7 +329,8 @@
       ],
       "people": [
         "thewolverineon3:balas_wolverine"
-      ]
+      ],
+      "gone": null
     },
     {
       "id": "2130430267038867966",
@@ -332,7 +346,8 @@
       ],
       "people": [
         "thewolverineon3:balas_wolverine"
-      ]
+      ],
+      "gone": null
     },
     {
       "id": "2130420732782084433",
@@ -348,7 +363,8 @@
       ],
       "people": [
         "thewolverineon3:balas_wolverine"
-      ]
+      ],
+      "gone": null
     },
     {
       "id": "2130110062790332650",
@@ -364,7 +380,8 @@
       ],
       "people": [
         "thewolverineon3:balas_wolverine"
-      ]
+      ],
+      "gone": null
     },
     {
       "id": "2129721569836495083",
@@ -380,7 +397,8 @@
       ],
       "people": [
         "thewolverineon3:balas_wolverine"
-      ]
+      ],
+      "gone": null
     },
     {
       "id": "2129656053256134835",
@@ -396,7 +414,8 @@
       ],
       "people": [
         "thewolverineon3:balas_wolverine"
-      ]
+      ],
+      "gone": null
     },
     {
       "id": "2129656004069511207",
@@ -412,7 +431,8 @@
       ],
       "people": [
         "thewolverineon3:balas_wolverine"
-      ]
+      ],
+      "gone": null
     },
     {
       "id": "2129379205682954353",
@@ -428,7 +448,8 @@
       ],
       "people": [
         "thewolverineon3:balas_wolverine"
-      ]
+      ],
+      "gone": null
     },
     {
       "id": "2129365142282580308",
@@ -444,7 +465,8 @@
       ],
       "people": [
         "thewolverineon3:balas_wolverine"
-      ]
+      ],
+      "gone": null
     },
     {
       "id": "2128636738239160815",
@@ -460,7 +482,8 @@
       ],
       "people": [
         "thewolverineon3:balas_wolverine"
-      ]
+      ],
+      "gone": null
     },
     {
       "id": "2128569997861835043",
@@ -476,7 +499,8 @@
       ],
       "people": [
         "thewolverineon3:balas_wolverine"
-      ]
+      ],
+      "gone": null
     },
     {
       "id": "2128559979946799396",
@@ -492,7 +516,8 @@
       ],
       "people": [
         "thewolverineon3:balas_wolverine"
-      ]
+      ],
+      "gone": null
     },
     {
       "id": "2128537666429874644",
@@ -509,7 +534,8 @@
       ],
       "people": [
         "247wolverine:samwebb77"
-      ]
+      ],
+      "gone": null
     },
     {
       "id": "2128534138139611489",
@@ -522,7 +548,8 @@
       "sites": [
         "bluebyninety"
       ],
-      "people": []
+      "people": [],
+      "gone": null
     },
     {
       "id": "2128528268160807084",
@@ -538,8 +565,9 @@
       ],
       "people": [
         "thewolverineon3:balas_wolverine"
-      ]
+      ],
+      "gone": null
     }
   ],
-  "updated": "2026-12-15T16:05:29.907Z"
+  "updated": "2026-12-16T22:12:25.197Z"
 }
