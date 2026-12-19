@@ -100,6 +100,23 @@
   ],
   "posts": [
     {
+      "id": "2134015170624258342",
+      "url": "https://x.com/allanw98/status/2134015170624258342",
+      "handle": "allanw98",
+      "name": "Allan Westerholt 🌹",
+      "created": "2026-12-18T19:57:19.000Z",
+      "text": "Hmmmm. \n\nThere’s ONE very notable omission. 👀🎩 \n\n#GoDeacs",
+      "image": "https://pbs.twimg.com/media/HZ2LfOfXkAAkoOn.jpg",
+      "sites": [
+        "247sports",
+        "247wolverine"
+      ],
+      "people": [
+        "247wolverine:byazuniga"
+      ],
+      "gone": null
+    },
+    {
       "id": "2132317350842302811",
       "url": "https://x.com/DylanEveryday/status/2132317350842302811",
       "handle": "DylanEveryday",
@@ -574,5 +591,5 @@
       "gone": null
     }
   ],
-  "updated": "2026-12-18T22:17:31.347Z"
+  "updated": "2026-12-19T03:31:29.513Z"
 }
