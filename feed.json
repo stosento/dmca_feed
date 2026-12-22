@@ -103,7 +103,13 @@
       "handle": "KSRonX",
       "url": "",
       "parent": "on3",
-      "people": []
+      "people": [
+        {
+          "key": "ksronx:roushksr",
+          "name": "Nick Roush",
+          "handle": "RoushKSR"
+        }
+      ]
     }
   ],
   "posts": [
@@ -616,5 +622,5 @@
       "gone": null
     }
   ],
-  "updated": "2026-12-22T21:45:50.781Z"
+  "updated": "2026-12-22T21:46:06.098Z"
 }
