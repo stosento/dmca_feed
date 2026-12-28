@@ -115,7 +115,7 @@
       "key": "on3usc",
       "name": "WeAreSC",
       "handle": "On3USC",
-      "url": "",
+      "url": "https://wearesc.com",
       "parent": "on3",
       "people": []
     }
@@ -647,5 +647,5 @@
       "gone": null
     }
   ],
-  "updated": "2026-12-28T15:20:03.651Z"
+  "updated": "2026-12-28T15:20:23.892Z"
 }
