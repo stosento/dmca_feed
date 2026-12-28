@@ -110,6 +110,14 @@
           "handle": "RoushKSR"
         }
       ]
+    },
+    {
+      "key": "on3usc",
+      "name": "WeAreSC",
+      "handle": "On3USC",
+      "url": "",
+      "parent": "on3",
+      "people": []
     }
   ],
   "posts": [
@@ -639,5 +647,5 @@
       "gone": null
     }
   ],
-  "updated": "2026-12-23T03:50:28.389Z"
+  "updated": "2026-12-28T15:20:03.651Z"
 }
