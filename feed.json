@@ -117,7 +117,13 @@
       "handle": "On3USC",
       "url": "https://wearesc.com",
       "parent": "on3",
-      "people": []
+      "people": [
+        {
+          "key": "on3usc:schraderon3",
+          "name": "Scott Schrader",
+          "handle": "SchraderOn3"
+        }
+      ]
     }
   ],
   "posts": [
@@ -647,5 +653,5 @@
       "gone": null
     }
   ],
-  "updated": "2026-12-28T15:20:23.892Z"
+  "updated": "2026-12-28T15:20:39.588Z"
 }
