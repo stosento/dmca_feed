@@ -119,6 +119,11 @@
           "key": "ksronx:rowlandrivals",
           "name": "Justin Rowland",
           "handle": "RowlandRIVALS"
+        },
+        {
+          "key": "ksronx:kysportsradio",
+          "name": "Matt Jones",
+          "handle": "KySportsRadio"
         }
       ]
     },
@@ -730,5 +735,5 @@
       "gone": null
     }
   ],
-  "updated": "2026-12-29T17:55:09.556Z"
+  "updated": "2026-12-29T17:58:17.439Z"
 }
