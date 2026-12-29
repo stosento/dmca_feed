@@ -7,7 +7,13 @@
       "name": "247Sports",
       "handle": "247Sports",
       "url": "https://247sports.com",
-      "people": []
+      "people": [
+        {
+          "key": "247sports:tomloy247",
+          "name": "Tom Loy",
+          "handle": "TomLoy247"
+        }
+      ]
     },
     {
       "key": "247wolverine",
@@ -675,5 +681,5 @@
       "gone": null
     }
   ],
-  "updated": "2026-12-29T17:35:40.066Z"
+  "updated": "2026-12-29T17:39:45.892Z"
 }
