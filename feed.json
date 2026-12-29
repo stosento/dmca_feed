@@ -139,6 +139,22 @@
   ],
   "posts": [
     {
+      "id": "2137963555898962290",
+      "url": "https://x.com/LegacyBlue_UK/status/2137963555898962290",
+      "handle": "LegacyBlue_UK",
+      "name": "Legacy Blue",
+      "created": "2026-12-29T17:26:47.000Z",
+      "text": "Clearly this says he is available but injured which doesn't equate to leaving.\n\nYou usually don't have to resign a 2 year contract.",
+      "image": "https://pbs.twimg.com/media/HauShfSWcAAf4D7.jpg",
+      "sites": [
+        "on3"
+      ],
+      "people": [
+        "on3:petenakos"
+      ],
+      "gone": null
+    },
+    {
       "id": "2137951071322374558",
       "url": "https://x.com/WildcatUKx/status/2137951071322374558",
       "handle": "WildcatUKx",
@@ -714,5 +730,5 @@
       "gone": null
     }
   ],
-  "updated": "2026-12-29T17:41:45.653Z"
+  "updated": "2026-12-29T17:55:09.556Z"
 }
