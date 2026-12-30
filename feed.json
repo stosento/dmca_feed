@@ -158,6 +158,23 @@
   ],
   "posts": [
     {
+      "id": "2138303662531170790",
+      "url": "https://x.com/WildcatUKx/status/2138303662531170790",
+      "handle": "WildcatUKx",
+      "name": "Wildcat",
+      "created": "2026-12-30T15:58:15.000Z",
+      "text": "Kenny isn't worth $6 million lol #BBN",
+      "image": "https://pbs.twimg.com/media/HazH2LwXUAAW2Rg.jpg",
+      "sites": [
+        "on3",
+        "ksronx"
+      ],
+      "people": [
+        "ksronx:rowlandrivals"
+      ],
+      "gone": null
+    },
+    {
       "id": "2138258806664769891",
       "url": "https://x.com/cseem20/status/2138258806664769891",
       "handle": "cseem20",
@@ -832,5 +849,5 @@
       "gone": null
     }
   ],
-  "updated": "2026-12-30T13:12:46.709Z"
+  "updated": "2026-12-30T19:36:04.624Z"
 }
