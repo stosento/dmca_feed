@@ -147,7 +147,13 @@
       "handle": "LettermenRow",
       "url": "https://www.on3.com",
       "parent": "on3",
-      "people": []
+      "people": [
+        {
+          "key": "lettermenrow:alexgleitman",
+          "name": "Alex Gleitman",
+          "handle": "alexgleitman"
+        }
+      ]
     }
   ],
   "posts": [
@@ -792,5 +798,5 @@
       "gone": null
     }
   ],
-  "updated": "2026-12-30T13:09:18.298Z"
+  "updated": "2026-12-30T13:09:44.676Z"
 }
