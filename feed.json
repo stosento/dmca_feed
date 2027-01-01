@@ -152,6 +152,11 @@
           "key": "lettermenrow:alexgleitman",
           "name": "Alex Gleitman",
           "handle": "alexgleitman"
+        },
+        {
+          "key": "lettermenrow:spencerholbrook",
+          "name": "Spencer Holbrook",
+          "handle": "SpencerHolbrook"
         }
       ]
     }
@@ -849,5 +854,5 @@
       "gone": null
     }
   ],
-  "updated": "2026-12-30T19:36:04.624Z"
+  "updated": "2027-01-01T04:06:07.323Z"
 }
