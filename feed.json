@@ -180,6 +180,23 @@
       "gone": null
     },
     {
+      "id": "2138679370466443412",
+      "url": "https://x.com/DylanEveryday/status/2138679370466443412",
+      "handle": "DylanEveryday",
+      "name": "Official Ohio State DG",
+      "created": "2026-12-31T16:51:11.000Z",
+      "text": "wtf is going on man (brad pitt moneyball voice)",
+      "image": "https://pbs.twimg.com/media/Ha4djOzXEAA7OZ1.jpg",
+      "sites": [
+        "on3",
+        "lettermenrow"
+      ],
+      "people": [
+        "lettermenrow:spencerholbrook"
+      ],
+      "gone": null
+    },
+    {
       "id": "2138303662531170790",
       "url": "https://x.com/WildcatUKx/status/2138303662531170790",
       "handle": "WildcatUKx",
@@ -871,5 +888,5 @@
       "gone": null
     }
   ],
-  "updated": "2027-01-01T04:06:37.758Z"
+  "updated": "2027-01-01T04:07:07.735Z"
 }
